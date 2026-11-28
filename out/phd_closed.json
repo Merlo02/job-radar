@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28T01:56:19Z",
+ "generated": "2026-11-28T23:47:50Z",
  "days": 14,
- "count": 59,
+ "count": 60,
  "items": [
   {
    "key": "industrial:mercedes:243500",
@@ -1030,6 +1030,24 @@
    "kind": "academic",
    "closed_at": "2026-11-28T01:56:19Z",
    "reason": "not seen for 10+ days"
+  },
+  {
+   "key": "ethz-phd:JOPG_ethz_zBtPwWHnM0fumyTFso",
+   "co": "ETH Zurich",
+   "big": true,
+   "title": "RobotX PhD Fellowship 2027",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_zBtPwWHnM0fumyTFso",
+   "loc": "100%, Zurich, fixed-term",
+   "loc_status": "eu",
+   "posted": "2026-10-05",
+   "first_seen": "2026-10-06T10:19:13Z",
+   "last_seen": "2026-11-28T01:56:19Z",
+   "ats": "ethz",
+   "country": "ch",
+   "dept": "Center for Robotics",
+   "kind": "academic",
+   "closed_at": "2026-11-28T23:47:50Z",
+   "reason": "not listed anymore"
   }
  ]
 }
