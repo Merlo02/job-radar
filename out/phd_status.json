@@ -1,14 +1,14 @@
 {
- "run_at": "2026-11-30T00:39:57Z",
- "duration_s": 207,
+ "run_at": "2026-12-01T09:24:55Z",
+ "duration_s": 220,
  "sources": 55,
  "failed": [
   "abg"
  ],
  "blocked": [],
- "new": 7,
- "open": 851,
- "recent": 142,
+ "new": 41,
+ "open": 823,
+ "recent": 176,
  "candidates": null,
  "warnings": [],
  "coverage": {
@@ -24,34 +24,34 @@
    "co": "ABG (tesi in Francia)",
    "type": "abg",
    "ok": false,
-   "error": "Gone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche",
-   "trace": "ner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2142, in abg_list\n    html = http(\"POST\", \"https://www.abg.asso.fr/fr/candidatOffres/recherche\", expect=\"text\", headers=hdr,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 618, in http\n    raise Gone(f\"{r.status_code} {url}\")\nGone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche\n",
-   "secs": 4.0
+   "error": "ReadTimeout: HTTPSConnectionPool(host='abg.asso.fr', port=443): Read timed out. (read timeout=40)",
+   "trace": "ne 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2138, in abg_list\n    session().get(\"https://www.abg.asso.fr/fr/candidatOffres\", timeout=40)\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='abg.asso.fr', port=443): Read timed out. (read timeout=40)\n",
+   "secs": 41.2
   },
   {
    "id": "at-nl",
    "co": "AcademicTransfer",
    "type": "academictransfer",
    "ok": true,
-   "raw": 44,
-   "matched": 32,
+   "raw": 41,
+   "matched": 29,
    "complete": false,
    "details": 0,
-   "secs": 206.4,
+   "secs": 208.1,
    "new": 0,
-   "closed": 0
+   "closed": 2
   },
   {
    "id": "boards-phd",
    "co": "Dottorati da LinkedIn, Indeed e altri portali",
    "type": "board_phd",
    "ok": true,
-   "raw": 800,
+   "raw": 799,
    "matched": 521,
    "complete": true,
    "details": 0,
-   "secs": 0.2,
-   "new": 7,
+   "secs": 0.3,
+   "new": 26,
    "closed": 0
   },
   {
@@ -62,7 +62,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 0.8
   },
   {
    "id": "dn-aegis",
@@ -72,7 +72,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.8
   },
   {
    "id": "dn-biohybrite",
@@ -82,7 +82,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.3
+   "secs": 1.9
   },
   {
    "id": "dn-bridge-ai",
@@ -92,7 +92,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 1.1
   },
   {
    "id": "dn-bug-id",
@@ -102,7 +102,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 1.4
   },
   {
    "id": "dn-cafe-bio",
@@ -112,7 +112,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.0
   },
   {
    "id": "dn-capture",
@@ -122,7 +122,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "id": "dn-cavecore",
@@ -132,7 +132,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "dn-cdtnet",
@@ -152,7 +152,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 5.0
+   "secs": 4.3
   },
   {
    "id": "dn-diamond",
@@ -162,7 +162,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "id": "dn-elegance",
@@ -172,7 +172,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 1.9
   },
   {
    "id": "dn-elevate",
@@ -182,7 +182,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 2.4
   },
   {
    "id": "dn-emanaire",
@@ -192,7 +192,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.4
+   "secs": 0.7
   },
   {
    "id": "dn-endure",
@@ -202,7 +202,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.7
+   "secs": 1.4
   },
   {
    "id": "dn-evomg-dn",
@@ -212,7 +212,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 5.3
+   "secs": 3.5
   },
   {
    "id": "dn-fados",
@@ -222,7 +222,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.0
+   "secs": 1.7
   },
   {
    "id": "dn-framebio",
@@ -232,7 +232,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 1.4
   },
   {
    "id": "dn-genaide",
@@ -242,7 +242,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "id": "dn-genome",
@@ -252,7 +252,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 0.8
   },
   {
    "id": "dn-heal-4ward",
@@ -262,7 +262,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.6
+   "secs": 0.8
   },
   {
    "id": "dn-her-care",
@@ -272,7 +272,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.8
+   "secs": 0.9
   },
   {
    "id": "dn-intros",
@@ -282,7 +282,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "id": "dn-istride",
@@ -302,7 +302,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "id": "dn-lowdataml",
@@ -312,7 +312,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 1.0
   },
   {
    "id": "dn-mediculous-remedy",
@@ -322,7 +322,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "id": "dn-met2adapt",
@@ -332,7 +332,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "id": "dn-mindnet",
@@ -342,7 +342,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.2
+   "secs": 1.3
   },
   {
    "id": "dn-miningbrines",
@@ -352,7 +352,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.3
+   "secs": 3.7
   },
   {
    "id": "dn-mlcare",
@@ -362,7 +362,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.7
+   "secs": 1.9
   },
   {
    "id": "dn-orfeus",
@@ -372,7 +372,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 1.0
   },
   {
    "id": "dn-protaiomics",
@@ -382,7 +382,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.2
+   "secs": 2.5
   },
   {
    "id": "dn-realise",
@@ -392,7 +392,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 0.8
   },
   {
    "id": "dn-reffracteur",
@@ -402,7 +402,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.7
+   "secs": 2.3
   },
   {
    "id": "dn-specx",
@@ -412,7 +412,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.6
+   "secs": 2.4
   },
   {
    "id": "dn-spring",
@@ -422,7 +422,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "dn-surerob",
@@ -442,7 +442,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 1.0
   },
   {
    "id": "dn-train-fast",
@@ -452,7 +452,8 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.2,
+   "new": 1
   },
   {
    "id": "dn-unchange",
@@ -462,7 +463,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.3
+   "secs": 2.7
   },
   {
    "id": "dn-variabiliti",
@@ -472,7 +473,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 5.8
   },
   {
    "id": "dn-wildbotics",
@@ -482,18 +483,18 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "id": "epfl-phd",
    "co": "EPFL",
    "type": "sf_rss",
    "ok": true,
-   "raw": 32,
+   "raw": 33,
    "matched": 6,
    "complete": false,
    "details": 0,
-   "secs": 4.0,
+   "secs": 3.3,
    "new": 0,
    "closed": 0
   },
@@ -502,39 +503,39 @@
    "co": "ETH Zurich",
    "type": "ethz",
    "ok": true,
-   "raw": 138,
+   "raw": 134,
    "matched": 28,
    "complete": true,
-   "details": 0,
-   "secs": 1.2,
-   "new": 0,
-   "closed": 0
+   "details": 6,
+   "secs": 3.9,
+   "new": 6,
+   "closed": 6
   },
   {
    "id": "industrial",
    "co": "Dottorati industriali (fonti aziendali)",
    "type": "industrial",
    "ok": true,
-   "raw": 34,
-   "matched": 34,
+   "raw": 36,
+   "matched": 36,
    "complete": true,
    "details": 0,
    "secs": 0.1,
-   "new": 0,
-   "closed": 0
+   "new": 4,
+   "closed": 2
   },
   {
    "id": "kuleuven-phd",
    "co": "KU Leuven",
    "type": "kuleuven",
    "ok": true,
-   "raw": 33,
+   "raw": 30,
    "matched": 21,
    "complete": true,
    "details": 0,
-   "secs": 2.8,
-   "new": 0,
-   "closed": 0
+   "secs": 1.9,
+   "new": 2,
+   "closed": 2
   },
   {
    "id": "naver-labs",
@@ -545,7 +546,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 1.3,
+   "secs": 1.0,
    "new": 0,
    "closed": 0
   },
@@ -557,33 +558,33 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "id": "ugent-phd",
    "co": "Ghent University",
    "type": "ugent",
    "ok": true,
-   "raw": 9,
-   "matched": 9,
+   "raw": 8,
+   "matched": 8,
    "complete": true,
-   "details": 0,
-   "secs": 1.2,
-   "new": 0,
-   "closed": 0
+   "details": 2,
+   "secs": 2.6,
+   "new": 2,
+   "closed": 3
   },
   {
    "id": "uzh-phd",
    "co": "Università di Zurigo (UZH)",
    "type": "prospective",
    "ok": true,
-   "raw": 109,
+   "raw": 102,
    "matched": 12,
    "complete": true,
    "details": 0,
-   "secs": 2.0,
+   "secs": 1.8,
    "new": 0,
-   "closed": 2
+   "closed": 0
   },
   {
    "id": "valeo-ai",
@@ -593,7 +594,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.5
+   "secs": 0.4
   }
  ]
 }

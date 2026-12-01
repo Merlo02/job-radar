@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T03:59:59Z",
+ "generated": "2026-12-01T09:24:55Z",
  "count": 10,
  "items": [
   {
@@ -110,12 +110,7 @@
    "requirements": "Candidatura unica sul portale ELLIS: dettagli sulla pagina.",
    "kind": "fellowship",
    "reachable": true,
-   "dates_found": [
-    {
-     "date": "2026-10-31",
-     "context": "ingen and the Max Planck Institute for... Read More 10/09/26 ELLIS PhD Program: Call for Applications 2026 Apply by 31 October 2026 to join the ELLIS PhD Program in 2027"
-    }
-   ]
+   "dates_found": []
   },
   {
    "id": "grow-tudelft",
@@ -166,12 +161,7 @@
    "requirements": "Candidatura sul portale ETH; dettagli nell'annuncio.",
    "kind": "fellowship",
    "reachable": true,
-   "dates_found": [
-    {
-     "date": "2026-10-27",
-     "context": "ully our guidelines: ETH AI Center Doctoral Fellowship Guidelines and visit our FAQs . The deadline for applications is October 27, 2026 (16:00 CET). Please note that we exclus"
-    }
-   ]
+   "dates_found": []
   },
   {
    "id": "cls",
@@ -183,12 +173,7 @@
    "requirements": "Dottorato congiunto ETH Zürich / Max Planck: dettagli sulla pagina.",
    "kind": "fellowship",
    "reachable": true,
-   "dates_found": [
-    {
-     "date": "2026-11-24",
-     "context": "to join our doctoral program in 2027 has closed. We are now evaluating all complete applications. Starting from Tuesday 24 November 2026, we will request submission of a 2-5 mi"
-    }
-   ]
+   "dates_found": []
   },
   {
    "id": "robotx",
@@ -202,12 +187,36 @@
    "reachable": true,
    "dates_found": [
     {
-     "date": "2026-11-27",
-     "context": "You choose up to three professors you would like to work with, and they review your application. Application deadline: 27 November 2026. Job description The research groups"
+     "date": "2026-11-03",
+     "context": "list:in & (Co-)Projektleiter:in AI Agents und Automation Service digitale Prüfungen (m/w/d) 100%, Zürich, befristet 03.11.2026 | Educational IT-Services Mitarbeiter"
     },
     {
-     "date": "2026-12-01",
-     "context": "ing Name the PDF with the application date (YYMMDD) and your last and first name. For example, Jane Miller applying on 1 December 2026 names her file 261201_MillerJane_applic"
+     "date": "2026-11-04",
+     "context": "(D-MAVT) Wissenschaftliche Assistenz Lehre – Entwurf und Digitales Entwerfen (m/w/d) 40%-100%, Zürich, befristet 04.11.2026 | Gramazio Kohler Research Post-docto"
+    },
+    {
+     "date": "2026-11-09",
+     "context": "bäudebereich Chemie (HC) Fachspezialist:in Aus- und Weiterbildung Datennetze (m/w/d) 40%-60%, Zürich, unbefristet 09.11.2026 | Informatikdienste - Datennetze Labo"
+    },
+    {
+     "date": "2026-11-10",
+     "context": "techniker:in Fachrichtung Sanitär (m/w/d) – mit Verantwortung und Herz für unsere Gebäude 100%, Zürich, unbefristet 10.11.2026 | Facility Services - Gebäudebereich Ch"
+    },
+    {
+     "date": "2026-11-13",
+     "context": "iophysics Wissenschaftliche:r Mitarbeiter:in Ingenieurgeodäsie (3D-Erfassung & LiDAR) 80%-100%, Zürich, befristet 13.11.2026 | Professur für Geosensorik und Ingenie"
+    },
+    {
+     "date": "2026-11-17",
+     "context": "18.11.2026 | ETH Phenomics Center Linux System-Administrator:in Webhosting (m/w/d) 80%-100%, Zürich, unbefristet 17.11.2026 | Informatikdienste Projektleiter:in"
+    },
+    {
+     "date": "2026-11-18",
+     "context": "Quantum computation Hauswart:in (m/w/d) – Mit Verantwortung und Herz für unsere Gebäude 100%, Zürich, unbefristet 18.11.2026 | Facility Services - Gebäudebereich ET"
+    },
+    {
+     "date": "2026-11-19",
+     "context": "d Ion Quantum Information Group (D-PHYS) Mitarbeiter:in im Info + Service Center (m/w/d) 80%, Zürich, unbefristet 19.11.2026 | Facility Services - Fachbereich IH"
     }
    ]
   }
