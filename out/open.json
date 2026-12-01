@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T21:58:09Z",
- "count": 1146,
+ "generated": "2026-12-01T05:17:29Z",
+ "count": 1133,
  "items": [
   {
    "key": "abb:GenAI-LLM-Application-Developer_JR00052801",
@@ -101,6 +101,20 @@
    "ats": "jibe"
   },
   {
+   "key": "amd:102466",
+   "co": "AMD (Silo AI)",
+   "target": "amd-silo",
+   "big": true,
+   "title": "AI Research Engineer (Life Sciences)",
+   "url": "https://careers.amd.com/careers-home/jobs/102466?lang=en-us",
+   "loc": "Stockholm, Sweden",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "jibe"
+  },
+  {
    "key": "amd:96090",
    "co": "AMD (Silo AI)",
    "target": "amd-silo",
@@ -111,7 +125,7 @@
    "loc_status": "eu",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "jibe"
   },
   {
@@ -125,7 +139,7 @@
    "loc_status": "eu",
    "posted": "2026-10-21",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "jibe"
   },
   {
@@ -139,7 +153,7 @@
    "loc_status": "eu",
    "posted": "2026-09-21",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "jibe"
   },
   {
@@ -153,7 +167,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "jibe"
   },
   {
@@ -167,7 +181,7 @@
    "loc_status": "eu",
    "posted": "2026-07-08",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -1021,7 +1035,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1036,7 +1050,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Software Development"
   },
@@ -1066,7 +1080,7 @@
    "loc_status": "eu",
    "posted": "2026-09-21",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Administrative Support"
   },
@@ -1096,7 +1110,7 @@
    "loc_status": "eu",
    "posted": "2026-09-21",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Editorial, Writing, & Content Management"
   },
@@ -1111,7 +1125,7 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1156,7 +1170,7 @@
    "loc_status": "eu",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1171,7 +1185,7 @@
    "loc_status": "eu",
    "posted": "2026-08-27",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1186,7 +1200,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Research Science"
   },
@@ -1201,7 +1215,7 @@
    "loc_status": "eu",
    "posted": "2026-09-11",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1216,7 +1230,7 @@
    "loc_status": "eu",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1246,7 +1260,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1261,7 +1275,7 @@
    "loc_status": "eu",
    "posted": "2026-10-09",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1276,7 +1290,7 @@
    "loc_status": "eu",
    "posted": "2026-05-08",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1291,7 +1305,7 @@
    "loc_status": "eu",
    "posted": "2026-06-16",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1306,7 +1320,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1381,7 +1395,7 @@
    "loc_status": "eu",
    "posted": "2026-09-22",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1396,7 +1410,7 @@
    "loc_status": "eu",
    "posted": "2026-09-18",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1411,7 +1425,7 @@
    "loc_status": "eu",
    "posted": "2026-08-31",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1426,7 +1440,7 @@
    "loc_status": "eu",
    "posted": "2026-06-17",
    "first_seen": "2026-10-27T12:33:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Data Science"
   },
@@ -1441,7 +1455,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Applied Science"
   },
@@ -1456,7 +1470,7 @@
    "loc_status": "eu",
    "posted": "2026-08-06",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Data Science"
   },
@@ -1471,7 +1485,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Leadership Development & Training"
   },
@@ -1486,7 +1500,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Systems, Quality, & Security Engineering"
   },
@@ -1501,7 +1515,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Systems, Quality, & Security Engineering"
   },
@@ -1516,7 +1530,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Systems, Quality, & Security Engineering"
   },
@@ -1531,7 +1545,7 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Software Development"
   },
@@ -1561,7 +1575,7 @@
    "loc_status": "eu",
    "posted": "2026-08-20",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "amazon",
    "dept": "Software Development"
   },
@@ -1706,7 +1720,7 @@
    "loc_status": "eu",
    "posted": "2026-04-09",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1720,7 +1734,7 @@
    "loc_status": "eu",
    "posted": "2026-04-09",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1734,7 +1748,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-16T18:29:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1748,7 +1762,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-10-13T16:44:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1762,7 +1776,7 @@
    "loc_status": "eu",
    "posted": "2026-08-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1776,7 +1790,7 @@
    "loc_status": "eu",
    "posted": "2026-08-20",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1790,7 +1804,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1804,7 +1818,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1818,7 +1832,7 @@
    "loc_status": "eu",
    "posted": "2026-09-07",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1832,7 +1846,7 @@
    "loc_status": "eu",
    "posted": "2026-04-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1846,7 +1860,7 @@
    "loc_status": "eu",
    "posted": "2026-02-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1860,7 +1874,7 @@
    "loc_status": "eu",
    "posted": "2026-02-16",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1874,7 +1888,7 @@
    "loc_status": "eu",
    "posted": "2025-09-30",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1888,7 +1902,7 @@
    "loc_status": "eu",
    "posted": "2026-02-12",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1902,7 +1916,7 @@
    "loc_status": "eu",
    "posted": "2025-03-31",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -1916,7 +1930,7 @@
    "loc_status": "eu",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "PhD Intern S5"
@@ -1932,7 +1946,7 @@
    "loc_status": "eu",
    "posted": "2026-05-03",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware"
   },
@@ -1947,7 +1961,7 @@
    "loc_status": "eu",
    "posted": "2026-09-24",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Machine Learning Research ICT4 – Machine Learning Research ICT5"
@@ -1963,7 +1977,7 @@
    "loc_status": "eu",
    "posted": "2026-08-26",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning ICT5"
@@ -1979,7 +1993,7 @@
    "loc_status": "eu",
    "posted": "2025-09-01",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning ICT3 – Machine Learning ICT4"
@@ -1995,7 +2009,7 @@
    "loc_status": "eu",
    "posted": "2026-08-10",
    "first_seen": "2026-10-14T08:29:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning ICT5"
@@ -2011,7 +2025,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-10-27T12:33:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT5"
@@ -2027,7 +2041,7 @@
    "loc_status": "eu",
    "posted": "2026-06-12",
    "first_seen": "2026-10-14T08:29:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT4"
@@ -2043,7 +2057,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT4"
@@ -2059,7 +2073,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT5"
@@ -2075,7 +2089,7 @@
    "loc_status": "eu",
    "posted": "2026-09-11",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT4 – Machine Learning Research ICT5"
@@ -2091,7 +2105,7 @@
    "loc_status": "eu",
    "posted": "2026-08-27",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Software Development Engineering ICT5"
@@ -2107,7 +2121,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Software Development Engineering ICT4"
@@ -2123,7 +2137,7 @@
    "loc_status": "eu",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Machine Learning ICT3 – Machine Learning ICT4"
@@ -2139,7 +2153,7 @@
    "loc_status": "eu",
    "posted": "2026-07-27",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Software Engineering Systems ICT3 – Software Engineering Systems ICT4"
@@ -2155,7 +2169,7 @@
    "loc_status": "eu",
    "posted": "2026-09-16",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Software Development Engineer - Firmware ICT2 – Software Development Engineer - Firmware ICT3"
@@ -2171,7 +2185,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Physical Design Engineer ICT2 – Physical Design Engineer ICT3"
@@ -2187,7 +2201,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Physical Design Engineer ICT2 – Physical Design Engineer ICT3"
@@ -2203,7 +2217,7 @@
    "loc_status": "eu",
    "posted": "2026-04-02",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Physical Analysis Engineering ICT2 – Physical Analysis Engineering ICT3"
@@ -2219,7 +2233,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "FE Engineering ICT2 – FE Engineering ICT3"
@@ -2235,7 +2249,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Software Development Engineering ICT4"
@@ -2251,7 +2265,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Physical Design Engineer ICT2 – Physical Design Engineer ICT3"
@@ -2267,26 +2281,10 @@
    "loc_status": "eu",
    "posted": "2026-09-08",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Design for Test Engineer ICT2"
-  },
-  {
-   "key": "apple:200688716",
-   "co": "Apple",
-   "target": "apple",
-   "big": true,
-   "title": "Early Careers Quality Engineer, Radar Engineering",
-   "url": "https://jobs.apple.com/en-gb/details/REQ-200688716/early-careers-quality-engineer-radar-engineering",
-   "loc": "Cork (Ireland)",
-   "loc_status": "eu",
-   "posted": "2026-10-22",
-   "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "apple",
-   "dept": "Corporate Functions",
-   "level": "Software Engineering Applications ICT2"
   },
   {
    "key": "apple:200695891",
@@ -2299,7 +2297,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Software Engineering Systems ICT2 – Software Engineering Systems ICT3"
@@ -2315,7 +2313,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Machine Learning ICT3"
@@ -2331,10 +2329,42 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Intern S4"
+  },
+  {
+   "key": "apple:200697022",
+   "co": "Apple",
+   "target": "apple",
+   "big": true,
+   "title": "Internship - Machine Learning Research",
+   "url": "https://jobs.apple.com/en-gb/details/200697022/internship-machine-learning-research",
+   "loc": "Paris (France)",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "apple",
+   "dept": "Machine Learning and AI",
+   "level": "Intern S4 – Intern S5"
+  },
+  {
+   "key": "apple:200697019",
+   "co": "Apple",
+   "target": "apple",
+   "big": true,
+   "title": "Internship - Machine Learning Research",
+   "url": "https://jobs.apple.com/en-gb/details/200697019/internship-machine-learning-research",
+   "loc": "Paris (France)",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "apple",
+   "dept": "Machine Learning and AI",
+   "level": "Intern S4 – Intern S5"
   },
   {
    "key": "apple:200692642",
@@ -2347,7 +2377,7 @@
    "loc_status": "eu",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Intern S4 – Intern S5"
@@ -2363,7 +2393,7 @@
    "loc_status": "eu",
    "posted": "2026-10-29",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Students",
    "level": "Intern S4 – Intern S5"
@@ -2379,7 +2409,7 @@
    "loc_status": "eu",
    "posted": "2026-10-29",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Students",
    "level": "Intern S4 – Intern S5"
@@ -2395,7 +2425,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "PhD Intern S5"
@@ -2411,7 +2441,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Intern S4 – Intern S5"
@@ -2427,7 +2457,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Intern S4 – Intern S5"
@@ -2443,7 +2473,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Machine Learning ICT2"
@@ -2459,7 +2489,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Software Development Engineering ICT4 – Software Development Engineering ICT5"
@@ -2475,7 +2505,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning ICT2 – Machine Learning ICT3"
@@ -2491,7 +2521,7 @@
    "loc_status": "eu",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "PhD Intern S5"
@@ -2507,26 +2537,10 @@
    "loc_status": "eu",
    "posted": "2026-07-30",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Software and Services",
    "level": "Machine Learning Research ICT3"
-  },
-  {
-   "key": "apple:200665642",
-   "co": "Apple",
-   "target": "apple",
-   "big": true,
-   "title": "Machine Learning Researcher - Apple Music - Recommender Systems",
-   "url": "https://jobs.apple.com/en-gb/details/REQ-200665642/machine-learning-researcher-apple-music-recommender-systems",
-   "loc": "London (United Kingdom)",
-   "loc_status": "eu",
-   "posted": "2026-05-30",
-   "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "apple",
-   "dept": "Machine Learning and AI",
-   "level": "Machine Learning ICT4 – Machine Learning ICT5"
   },
   {
    "key": "apple:200693132",
@@ -2539,7 +2553,7 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning ICT4 – Machine Learning ICT5"
@@ -2555,7 +2569,7 @@
    "loc_status": "eu",
    "posted": "2026-09-28",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware"
   },
@@ -2570,7 +2584,7 @@
    "loc_status": "eu",
    "posted": "2026-11-05",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Silicon Validation Engineering ICT2 – Silicon Validation Engineering ICT3"
@@ -2586,7 +2600,7 @@
    "loc_status": "eu",
    "posted": "2026-11-05",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Silicon Validation Engineering ICT2 – Silicon Validation Engineering ICT3"
@@ -2602,7 +2616,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Hardware",
    "level": "Machine Learning ICT4"
@@ -2618,7 +2632,7 @@
    "loc_status": "eu",
    "posted": "2026-07-14",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT3 – Machine Learning Research ICT4"
@@ -2634,7 +2648,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Eng Masters Intern S5"
@@ -2650,7 +2664,7 @@
    "loc_status": "eu",
    "posted": "2026-07-17",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT4 – Machine Learning Research ICT5"
@@ -2666,7 +2680,7 @@
    "loc_status": "eu",
    "posted": "2025-10-09",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "apple",
    "dept": "Machine Learning and AI",
    "level": "Machine Learning Research ICT5"
@@ -2680,19 +2694,7 @@
    "loc": "Budapest, Hungary",
    "loc_status": "eu",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "radancy"
-  },
-  {
-   "key": "arm:100031426432",
-   "co": "Arm",
-   "big": true,
-   "title": "AI Software Engineer - C++/Python",
-   "url": "https://careers.arm.com/en/job/lund/ai-software-engineer-c-python/33099/100031426432",
-   "loc": "Multiple locations",
-   "loc_status": "unknown",
-   "first_seen": "2026-10-13T16:44:58Z",
-   "last_seen": "2026-11-20T01:36:46Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2704,7 +2706,7 @@
    "loc": "Multiple locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2716,7 +2718,7 @@
    "loc": "Cambridge, United Kingdom",
    "loc_status": "eu",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2728,7 +2730,7 @@
    "loc": "Budapest, Hungary",
    "loc_status": "eu",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2740,7 +2742,7 @@
    "loc": "Budapest, Hungary",
    "loc_status": "eu",
    "first_seen": "2026-10-13T11:31:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2752,7 +2754,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2764,7 +2766,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2776,7 +2778,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2788,7 +2790,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2812,7 +2814,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2848,7 +2850,7 @@
    "loc": "Budapest, Hungary",
    "loc_status": "eu",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2860,7 +2862,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-31T18:54:04Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2872,7 +2874,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2884,7 +2886,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2896,7 +2898,7 @@
    "loc": "Lund, Sweden",
    "loc_status": "eu",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2908,7 +2910,7 @@
    "loc": "Cambridge, United Kingdom",
    "loc_status": "eu",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2932,7 +2934,7 @@
    "loc": "Cambridge, United Kingdom",
    "loc_status": "eu",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -2946,7 +2948,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -2960,7 +2962,7 @@
    "loc_status": "eu",
    "posted": "2026-10-23",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3002,7 +3004,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3016,7 +3018,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3030,7 +3032,7 @@
    "loc_status": "eu",
    "posted": "2026-10-23",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3044,7 +3046,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3058,7 +3060,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3072,7 +3074,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3086,7 +3088,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3100,7 +3102,7 @@
    "loc_status": "eu",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3129,20 +3131,6 @@
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
    "last_seen": "2026-11-26T23:24:21Z",
-   "ats": "sf_rss"
-  },
-  {
-   "key": "bmw:1445973433",
-   "co": "BMW Group",
-   "target": "bmw",
-   "big": true,
-   "title": "Praktikant Fahrzeugsicherheit mit Schwerpunkt Datenanalyse und Künstliche Intelligenz (w/m/x)",
-   "url": "https://jobs.bmwgroup.com/job/M%C3%BCnchen-Praktikant-Fahrzeugsicherheit-mit-Schwerpunkt-Datenanalyse-und-K%C3%BCnstliche-Intelligenz-%28wmx%29-BY-80809/1445973433/",
-   "loc": "München, BY, DE, 80809",
-   "loc_status": "eu",
-   "posted": "2026-11-07",
-   "first_seen": "2026-11-07T19:09:33Z",
-   "last_seen": "2026-11-21T01:27:41Z",
    "ats": "sf_rss"
   },
   {
@@ -3184,7 +3172,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3198,7 +3186,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3212,7 +3200,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3226,7 +3214,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3240,7 +3228,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -3268,7 +3256,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-10-13T16:44:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3282,7 +3270,7 @@
    "loc_status": "eu",
    "posted": "2024-09-17",
    "first_seen": "2026-10-05T15:23:47Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3296,7 +3284,7 @@
    "loc_status": "eu",
    "posted": "2026-11-15",
    "first_seen": "2026-11-15T20:00:39Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3310,7 +3298,7 @@
    "loc_status": "eu",
    "posted": "2026-04-20",
    "first_seen": "2026-10-05T15:23:47Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3324,7 +3312,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3338,7 +3326,7 @@
    "loc_status": "eu",
    "posted": "2026-04-20",
    "first_seen": "2026-10-05T15:23:47Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3352,7 +3340,7 @@
    "loc_status": "eu",
    "posted": "2026-11-15",
    "first_seen": "2026-11-15T20:00:39Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3366,7 +3354,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "jibe"
   },
   {
@@ -3380,7 +3368,7 @@
    "loc_status": "eu",
    "posted": "2026-11-05",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3394,7 +3382,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3408,7 +3396,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-10-13T16:44:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3422,21 +3410,7 @@
    "loc_status": "eu",
    "posted": "2026-09-15",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "smartrecruiters"
-  },
-  {
-   "key": "bosch:744000151607894",
-   "co": "Bosch",
-   "target": "bosch",
-   "big": true,
-   "title": "AI/GenAI Fejlesztő I AI/GenAI Engineer",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000151607894",
-   "loc": "Miskolc, HU",
-   "loc_status": "eu",
-   "posted": "2026-09-24",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-20T01:36:46Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3450,7 +3424,7 @@
    "loc_status": "eu",
    "posted": "2026-08-18",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3464,7 +3438,7 @@
    "loc_status": "eu",
    "posted": "2026-09-22",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3478,7 +3452,7 @@
    "loc_status": "eu",
    "posted": "2026-09-09",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3492,7 +3466,7 @@
    "loc_status": "eu",
    "posted": "2026-11-05",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3506,7 +3480,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3520,7 +3494,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3534,7 +3508,7 @@
    "loc_status": "eu",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3562,7 +3536,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3577,6 +3551,20 @@
    "posted": "2026-10-20",
    "first_seen": "2026-10-28T09:12:08Z",
    "last_seen": "2026-11-26T23:24:21Z",
+   "ats": "smartrecruiters"
+  },
+  {
+   "key": "bosch:744000164291879",
+   "co": "Bosch",
+   "target": "bosch",
+   "big": true,
+   "title": "Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164291879",
+   "loc": "Ovar, PT",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3618,7 +3606,7 @@
    "loc_status": "eu",
    "posted": "2026-09-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3632,7 +3620,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3646,7 +3634,7 @@
    "loc_status": "eu",
    "posted": "2026-10-01",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3660,7 +3648,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3674,7 +3662,7 @@
    "loc_status": "eu",
    "posted": "2026-07-03",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3702,7 +3690,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3716,7 +3704,7 @@
    "loc_status": "eu",
    "posted": "2026-09-16",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3786,7 +3774,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27T23:03:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3800,7 +3788,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3814,7 +3802,7 @@
    "loc_status": "eu",
    "posted": "2026-10-29",
    "first_seen": "2026-10-29T10:44:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3842,7 +3830,7 @@
    "loc_status": "eu",
    "posted": "2026-10-16",
    "first_seen": "2026-10-16T18:29:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3856,7 +3844,7 @@
    "loc_status": "eu",
    "posted": "2026-11-23",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3870,7 +3858,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3884,7 +3872,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -3897,7 +3885,7 @@
    "loc_status": "eu",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-28T21:56:45Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workday"
   },
   {
@@ -3910,7 +3898,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-28T21:56:45Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workday"
   },
   {
@@ -3923,7 +3911,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-28T21:56:45Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workday"
   },
   {
@@ -3936,8 +3924,22 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-28T21:56:45Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workday"
+  },
+  {
+   "key": "cohere:6feace09-9785-4f66-92e7-a310dd513cb0",
+   "co": "Cohere",
+   "target": "cohere",
+   "big": true,
+   "title": "AI Engineer - Cybersecurity",
+   "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0",
+   "loc": "Prague (Czech Republic)",
+   "loc_status": "eu",
+   "posted": "2026-11-27",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "ashby"
   },
   {
    "key": "cohere:dc881634-ca66-46e5-90ff-43ad83080de2",
@@ -3950,7 +3952,7 @@
    "loc_status": "eu",
    "posted": "2026-11-09",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3964,7 +3966,7 @@
    "loc_status": "eu",
    "posted": "2026-05-12",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3978,7 +3980,7 @@
    "loc_status": "eu",
    "posted": "2026-08-24",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -3992,7 +3994,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-14T10:35:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4006,7 +4008,7 @@
    "loc_status": "eu",
    "posted": "2026-08-17",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4020,7 +4022,7 @@
    "loc_status": "eu",
    "posted": "2025-09-16",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4034,7 +4036,7 @@
    "loc_status": "eu",
    "posted": "2026-08-13",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4048,7 +4050,7 @@
    "loc_status": "eu",
    "posted": "2025-08-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4062,7 +4064,7 @@
    "loc_status": "eu",
    "posted": "2024-11-01",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4076,7 +4078,7 @@
    "loc_status": "eu",
    "posted": "2025-06-13",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4090,7 +4092,7 @@
    "loc_status": "eu",
    "posted": "2025-06-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4104,7 +4106,7 @@
    "loc_status": "eu",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4118,7 +4120,7 @@
    "loc_status": "eu",
    "posted": "2026-10-31",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4132,7 +4134,7 @@
    "loc_status": "eu",
    "posted": "2025-02-20",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4146,7 +4148,7 @@
    "loc_status": "eu",
    "posted": "2025-02-20",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4160,7 +4162,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-07T19:09:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4173,7 +4175,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -4186,7 +4188,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -4199,7 +4201,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "smartrecruiters"
   },
   {
@@ -4278,7 +4280,7 @@
    "loc_status": "eu",
    "posted": "2025-08-27",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -4292,7 +4294,7 @@
    "loc_status": "eu",
    "posted": "2025-04-18",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -4306,7 +4308,7 @@
    "loc_status": "eu",
    "posted": "2025-11-13",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4418,7 +4420,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -4446,7 +4448,7 @@
    "loc_status": "eu",
    "posted": "2026-09-27",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -4460,7 +4462,7 @@
    "loc_status": "eu",
    "posted": "2026-10-01",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -4474,7 +4476,7 @@
    "loc_status": "eu",
    "posted": "2026-11-23",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -4488,21 +4490,8 @@
    "loc_status": "eu",
    "posted": "2026-09-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
-  },
-  {
-   "key": "ethz:JOPG_ethz_G5U0mMTovC6WeOdD9F",
-   "co": "ETH Zurich",
-   "target": "ethz",
-   "big": true,
-   "title": "AI for Science Engineer",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_G5U0mMTovC6WeOdD9F",
-   "loc": "Zurich, Switzerland",
-   "loc_status": "eu",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "links"
   },
   {
    "key": "ethz:JOPG_ethz_jvNUQiLnzPb5edkAGo",
@@ -4514,7 +4503,7 @@
    "loc": "Zurich, Switzerland",
    "loc_status": "eu",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -4527,20 +4516,20 @@
    "loc": "Zurich, Switzerland",
    "loc_status": "eu",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
-   "key": "ethz:JOPG_ethz_T7PewHjDK5ZdcetTmW",
+   "key": "ethz:JOPG_ethz_jVJ4V3umHpD8k9nG4x",
    "co": "ETH Zurich",
    "target": "ethz",
    "big": true,
-   "title": "Machine Learning Engineer",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_T7PewHjDK5ZdcetTmW",
+   "title": "Geospatial AI Research Engineer",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jVJ4V3umHpD8k9nG4x",
    "loc": "Zurich, Switzerland",
    "loc_status": "eu",
-   "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -4553,20 +4542,7 @@
    "loc": "Zurich, Switzerland",
    "loc_status": "eu",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "links"
-  },
-  {
-   "key": "ethz:JOPG_ethz_osPAfgMWNM4uQUVsCP",
-   "co": "ETH Zurich",
-   "target": "ethz",
-   "big": true,
-   "title": "Researcher (ML focus) in Soft Robotics Systems",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_osPAfgMWNM4uQUVsCP",
-   "loc": "Zurich, Switzerland",
-   "loc_status": "eu",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -4579,7 +4555,20 @@
    "loc": "Zurich, Switzerland",
    "loc_status": "eu",
    "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "links"
+  },
+  {
+   "key": "eumetsat:6vgun6f21wtgj26uyhwf7wm3c1uwxdn",
+   "co": "EUMETSAT",
+   "target": "eumetsat",
+   "big": true,
+   "title": "VN 26/54 Junior Machine Learning Engineer for Earth Observation",
+   "url": "https://eumetsat.onlyfy.jobs/en/job/6vgun6f21wtgj26uyhwf7wm3c1uwxdn",
+   "loc": "Darmstadt, Germany",
+   "loc_status": "eu",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -4592,7 +4581,7 @@
    "loc": "Darmstadt, Germany",
    "loc_status": "eu",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -4606,7 +4595,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-10-06T07:48:13Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4620,7 +4609,7 @@
    "loc_status": "eu",
    "posted": "2026-10-11",
    "first_seen": "2026-10-12T10:43:57Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4634,7 +4623,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4648,7 +4637,7 @@
    "loc_status": "eu",
    "posted": "2026-08-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -4662,7 +4651,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4676,7 +4665,7 @@
    "loc_status": "eu",
    "posted": "2026-11-23",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4690,7 +4679,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-10-29T10:44:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4704,7 +4693,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4732,7 +4721,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4760,7 +4749,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4802,7 +4791,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4858,7 +4847,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4900,7 +4889,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27T23:03:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4928,7 +4917,7 @@
    "loc_status": "eu",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -4956,7 +4945,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -4984,7 +4973,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -4998,7 +4987,7 @@
    "loc_status": "eu",
    "posted": "2026-10-16",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -5012,7 +5001,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -5142,20 +5131,6 @@
    "ats": "sf_rss"
   },
   {
-   "key": "faculty:0b6ad03f-8633-47ef-9dec-a8eb3cebf9b2",
-   "co": "Faculty",
-   "target": "faculty",
-   "big": false,
-   "title": "Data Scientist",
-   "url": "https://jobs.ashbyhq.com/faculty/0b6ad03f-8633-47ef-9dec-a8eb3cebf9b2",
-   "loc": "London (United Kingdom) · remote",
-   "loc_status": "eu",
-   "posted": "2026-11-17",
-   "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "ashby"
-  },
-  {
    "key": "faculty:3b2ac25e-8607-40bc-aae3-8705cd826831",
    "co": "Faculty",
    "target": "faculty",
@@ -5166,7 +5141,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27T23:03:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5180,7 +5155,7 @@
    "loc_status": "eu",
    "posted": "2025-12-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5194,7 +5169,7 @@
    "loc_status": "eu",
    "posted": "2026-02-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5208,7 +5183,7 @@
    "loc_status": "eu",
    "posted": "2026-09-04",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5222,7 +5197,7 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5236,7 +5211,7 @@
    "loc_status": "eu",
    "posted": "2026-09-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5250,7 +5225,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5264,7 +5239,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5352,20 +5327,6 @@
    "ats": "workday"
   },
   {
-   "key": "google-eu:96799335437476550",
-   "co": "Google",
-   "target": "deepmind",
-   "big": true,
-   "title": "AI Innovation Engineer, Google Cloud",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/96799335437476550-ai-innovation-engineer-google-cloud",
-   "loc": "Frankfurt am Main, Germany (DE); Zürich, Switzerland (CH); Munich, Germany (DE); London, UK (GB); Berlin, Germany (DE)",
-   "loc_status": "eu",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "google"
-  },
-  {
    "key": "google-eu:93905211721949894",
    "co": "Google",
    "target": "deepmind",
@@ -5376,7 +5337,7 @@
    "loc_status": "eu",
    "posted": "2026-10-09",
    "first_seen": "2026-10-10T09:46:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5390,7 +5351,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5404,7 +5365,7 @@
    "loc_status": "eu",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5418,7 +5379,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5432,21 +5393,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-14T19:00:54Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "google"
-  },
-  {
-   "key": "google-eu:134930254807343814",
-   "co": "Google",
-   "target": "deepmind",
-   "big": true,
-   "title": "Forward Deployed Engineer, Generative AI, Google Cloud",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/134930254807343814-forward-deployed-engineer-generative-ai-google-cloud",
-   "loc": "Warsaw, Poland (PL); Wrocław, Poland (PL)",
-   "loc_status": "eu",
-   "posted": "2026-10-30",
-   "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5460,7 +5407,7 @@
    "loc_status": "eu",
    "posted": "2026-09-14",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5474,7 +5421,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5488,7 +5435,7 @@
    "loc_status": "eu",
    "posted": "2026-06-08",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5502,7 +5449,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5516,7 +5463,7 @@
    "loc_status": "eu",
    "posted": "2026-08-07",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5530,7 +5477,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27T23:03:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5544,7 +5491,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5558,7 +5505,21 @@
    "loc_status": "eu",
    "posted": "2025-06-26",
    "first_seen": "2026-10-05T15:23:47Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "google"
+  },
+  {
+   "key": "deepmind:128577818861675206",
+   "co": "Google DeepMind",
+   "target": "deepmind",
+   "big": true,
+   "title": "Agent Swarm Research Scientist, DeepMind",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/128577818861675206-agent-swarm-research-scientist-deepmind",
+   "loc": "London, UK (GB)",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5572,7 +5533,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-08T10:31:13Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5586,21 +5547,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "google"
-  },
-  {
-   "key": "deepmind:99615121633878726",
-   "co": "Google DeepMind",
-   "target": "deepmind",
-   "big": true,
-   "title": "Research Engineer, Biosecurity, DeepMind",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/99615121633878726-research-engineer-biosecurity-deepmind",
-   "loc": "London, UK (GB)",
-   "loc_status": "eu",
-   "posted": "2026-10-06",
-   "first_seen": "2026-10-07T10:12:29Z",
-   "last_seen": "2026-11-26T23:24:21Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5614,7 +5561,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5628,7 +5575,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5642,7 +5589,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5656,7 +5603,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5670,7 +5617,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-07T10:12:29Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5684,7 +5631,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-10-12T10:43:57Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5698,21 +5645,7 @@
    "loc_status": "eu",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "google"
-  },
-  {
-   "key": "deepmind:123047855462982342",
-   "co": "Google DeepMind",
-   "target": "deepmind",
-   "big": true,
-   "title": "Research Scientist, Gemini Vision, DeepMind",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/123047855462982342-research-scientist-gemini-vision-deepmind",
-   "loc": "Mountain View, CA, USA (US); Zürich, Switzerland (CH); Los Angeles, CA, USA (US); New York, NY, USA (US)",
-   "loc_status": "eu",
-   "posted": "2026-09-30",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5726,7 +5659,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5740,7 +5673,7 @@
    "loc_status": "eu",
    "posted": "2026-11-09",
    "first_seen": "2026-11-09T23:38:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5754,7 +5687,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5768,7 +5701,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5782,7 +5715,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "google"
   },
   {
@@ -5796,7 +5729,7 @@
    "loc_status": "eu",
    "posted": "2026-07-14",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -5810,7 +5743,7 @@
    "loc_status": "eu",
    "posted": "2026-07-14",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -5824,147 +5757,7 @@
    "loc_status": "eu",
    "posted": "2026-07-14",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894608002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Firmware Engineer 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894608002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894149002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Hardware Engineer 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894149002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8843258002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Silicon Engineer 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8843258002",
-   "loc": "Bristol, UK; Cambridge, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894177002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Software Engineer, AI Compute Libraries & Performance 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894177002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894364002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Software Engineer, AI/ ML Test Systems 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894364002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894310002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Software Engineer, Accelerator Modelling 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894310002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894145002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Software Engineer, Analysis Tools 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894145002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894887002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Software Engineer, Drivers and Utilities 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894887002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894466002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate Software Engineer, Frameworks 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894466002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "graphcore:8894323002",
-   "co": "Graphcore",
-   "target": "graphcore",
-   "big": true,
-   "title": "Graduate UX Engineer 2027",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894323002",
-   "loc": "Bristol, UK",
-   "loc_status": "eu",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -5978,7 +5771,7 @@
    "loc_status": "eu",
    "posted": "2026-04-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -5992,7 +5785,7 @@
    "loc_status": "eu",
    "posted": "2026-04-14",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -6227,7 +6020,7 @@
    "loc_status": "eu",
    "posted": "2026-08-21",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6241,7 +6034,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6255,7 +6048,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6269,7 +6062,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6283,21 +6076,7 @@
    "loc_status": "eu",
    "posted": "2025-01-13",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "greenhouse"
-  },
-  {
-   "key": "helsing:5035173101",
-   "co": "Helsing",
-   "target": "helsing",
-   "big": true,
-   "title": "Early Careers - Aerospace and Aeronautical Engineering",
-   "url": "https://helsing.ai/jobs/5035173101?gh_jid=5035173101",
-   "loc": "London; Munich",
-   "loc_status": "eu",
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6311,7 +6090,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6325,7 +6104,7 @@
    "loc_status": "eu",
    "posted": "2026-07-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6339,7 +6118,7 @@
    "loc_status": "eu",
    "posted": "2025-12-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6353,7 +6132,7 @@
    "loc_status": "eu",
    "posted": "2025-12-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -6367,7 +6146,7 @@
    "loc_status": "eu",
    "posted": "2026-09-09",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6380,7 +6159,7 @@
    "loc_status": "eu",
    "posted": "2026-04-30",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6393,7 +6172,7 @@
    "loc_status": "eu",
    "posted": "2026-06-17",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6406,7 +6185,7 @@
    "loc_status": "eu",
    "posted": "2026-07-15",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6419,7 +6198,7 @@
    "loc_status": "eu",
    "posted": "2026-11-09",
    "first_seen": "2026-11-09T23:38:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6432,7 +6211,7 @@
    "loc_status": "eu",
    "posted": "2026-08-14",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6445,7 +6224,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6459,7 +6238,7 @@
    "loc_status": "eu",
    "posted": "2026-03-04",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6473,7 +6252,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6487,7 +6266,7 @@
    "loc_status": "eu",
    "posted": "2026-10-01",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6501,7 +6280,7 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6515,7 +6294,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6529,7 +6308,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6543,7 +6322,7 @@
    "loc_status": "eu",
    "posted": "2026-09-09",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "teamtailor"
   },
   {
@@ -6557,7 +6336,7 @@
    "loc_status": "eu",
    "posted": "2026-05-29",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workable"
   },
   {
@@ -6571,7 +6350,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-28T21:56:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Data & Analytics"
   },
@@ -6586,7 +6365,7 @@
    "loc_status": "eu",
    "posted": "2026-11-23",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Infrastructure & Technology"
   },
@@ -6601,7 +6380,7 @@
    "loc_status": "eu",
    "posted": "2026-09-15",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Data & Analytics"
   },
@@ -6616,7 +6395,7 @@
    "loc_status": "eu",
    "posted": "2026-10-16",
    "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Consulting"
   },
@@ -6631,7 +6410,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Software Engineering"
   },
@@ -6646,7 +6425,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Software Engineering"
   },
@@ -6661,7 +6440,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-28T21:56:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Data & Analytics"
   },
@@ -6670,13 +6449,13 @@
    "co": "IBM",
    "target": "ibm",
    "big": true,
-   "title": "Chef de projet Intelligence Artificielle / Data H/F - IBM Client Innovation Center - Strasbourg",
+   "title": "Chef de projet Intelligence Artificielle / Data H/F - IBM FutureNow Center - Strasbourg",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=133556",
    "loc": "Multiple Cities, France",
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-28T21:56:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Project Management"
   },
@@ -6691,22 +6470,7 @@
    "loc_status": "eu",
    "posted": "2026-10-30",
    "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "ibm",
-   "dept": "Data & Analytics"
-  },
-  {
-   "key": "ibm:132034",
-   "co": "IBM",
-   "target": "ibm",
-   "big": true,
-   "title": "Data Scientist - Artificial Intelligence | UK Public Sector",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=132034",
-   "loc": "Multiple Cities, United Kingdom · Hybrid",
-   "loc_status": "eu",
-   "posted": "2026-09-17",
-   "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Data & Analytics"
   },
@@ -6721,7 +6485,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Infrastructure & Technology"
   },
@@ -6736,39 +6500,9 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-26T20:12:56Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Enterprise Operations"
-  },
-  {
-   "key": "ibm:146420",
-   "co": "IBM",
-   "target": "ibm",
-   "big": true,
-   "title": "IBM internship AI Enginner",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420",
-   "loc": "Multiple Cities, Romania · Hybrid",
-   "loc_status": "eu",
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-28T21:56:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "ibm",
-   "dept": "Data & Analytics"
-  },
-  {
-   "key": "ibm:137744",
-   "co": "IBM",
-   "target": "ibm",
-   "big": true,
-   "title": "Ingénieur Assurance Qualité IA H/F - IBM FNC",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=137744",
-   "loc": "Lille, FR, France · Hybrid",
-   "loc_status": "eu",
-   "posted": "2026-10-26",
-   "first_seen": "2026-10-26T20:12:56Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "ibm",
-   "dept": "Software Engineering"
   },
   {
    "key": "ibm:137742",
@@ -6781,7 +6515,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-26T20:12:56Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Software Engineering"
   },
@@ -6796,7 +6530,22 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-26T20:12:56Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "ibm",
+   "dept": "Software Engineering"
+  },
+  {
+   "key": "ibm:137744",
+   "co": "IBM",
+   "target": "ibm",
+   "big": true,
+   "title": "Ingénieur Assurance Qualité IA H/F - IBM FutureNow Center",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=137744",
+   "loc": "Lille, FR, France · Hybrid",
+   "loc_status": "eu",
+   "posted": "2026-10-26",
+   "first_seen": "2026-10-26T20:12:56Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Software Engineering"
   },
@@ -6811,9 +6560,54 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Data & Analytics"
+  },
+  {
+   "key": "ibm:146763",
+   "co": "IBM",
+   "target": "ibm",
+   "big": true,
+   "title": "Ingénieur en science des données IA H/F - IBM FutureNow Center - Strasbourg",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146763",
+   "loc": "Multiple Cities, France · Hybrid",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "ibm",
+   "dept": "Data & Analytics"
+  },
+  {
+   "key": "ibm:146776",
+   "co": "IBM",
+   "target": "ibm",
+   "big": true,
+   "title": "Ingénieur en science des données IA H/F - IBM FutureNow Center - Strasbourg",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146776",
+   "loc": "Bois Colombes Cedex, FR, France · Hybrid",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "ibm",
+   "dept": "Data & Analytics"
+  },
+  {
+   "key": "ibm:142013",
+   "co": "IBM",
+   "target": "ibm",
+   "big": true,
+   "title": "Internship AI Quality Software Engineer (f/m/x)",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142013",
+   "loc": "Ehningen, DE, Germany",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "ibm",
+   "dept": "Infrastructure & Technology"
   },
   {
    "key": "ibm:139192",
@@ -6826,7 +6620,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-28T21:56:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Cloud"
   },
@@ -6841,7 +6635,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ibm",
    "dept": "Research"
   },
@@ -6855,7 +6649,7 @@
    "loc": "Rüschlikon, Zurich, Switzerland",
    "loc_status": "eu",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -6868,7 +6662,7 @@
    "loc": "Rüschlikon, Zurich, Switzerland",
    "loc_status": "eu",
    "first_seen": "2026-10-27T12:33:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -6881,7 +6675,7 @@
    "loc": "Italy",
    "loc_status": "eu",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -6894,7 +6688,7 @@
    "loc": "Italy",
    "loc_status": "eu",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -6950,7 +6744,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -6964,7 +6758,7 @@
    "loc_status": "eu",
    "posted": "2026-10-03",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -6978,7 +6772,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -7006,7 +6800,7 @@
    "loc_status": "eu",
    "posted": "2026-10-03",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -7020,7 +6814,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -7034,7 +6828,7 @@
    "loc_status": "eu",
    "posted": "2025-07-04",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -7048,7 +6842,7 @@
    "loc_status": "eu",
    "posted": "2026-09-08",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -7062,7 +6856,7 @@
    "loc_status": "eu",
    "posted": "2025-11-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -7076,7 +6870,7 @@
    "loc_status": "eu",
    "posted": "2024-07-06",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -7090,7 +6884,7 @@
    "loc_status": "eu",
    "posted": "2026-07-29",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -7104,7 +6898,7 @@
    "loc_status": "eu",
    "posted": "2026-07-29",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -7143,7 +6937,7 @@
    "loc_status": "eu",
    "posted": "2026-09-21",
    "first_seen": "2026-10-10T09:46:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -7156,7 +6950,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-14T19:00:54Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -7702,7 +7496,7 @@
    "loc_status": "eu",
    "posted": "2026-06-26",
    "first_seen": "2026-10-05T16:34:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7716,7 +7510,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7730,7 +7524,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7744,7 +7538,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-21T19:01:32Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7758,7 +7552,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7772,7 +7566,7 @@
    "loc_status": "eu",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7786,7 +7580,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7799,7 +7593,7 @@
    "loc": "Cologne, Dusseldorf, Frankfurt, Hamburg, Munich, Stuttgart (Germany, Germany, Germany, Germany, Germany, Germany)",
    "loc_status": "eu",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7813,7 +7607,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7841,7 +7635,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7855,7 +7649,7 @@
    "loc_status": "eu",
    "posted": "2026-06-03",
    "first_seen": "2026-10-05T16:34:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7869,7 +7663,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-05T16:34:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7883,7 +7677,7 @@
    "loc_status": "eu",
    "posted": "2025-06-23",
    "first_seen": "2026-10-05T16:34:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7897,7 +7691,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7911,7 +7705,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7925,7 +7719,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7939,7 +7733,7 @@
    "loc_status": "eu",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7953,7 +7747,7 @@
    "loc_status": "eu",
    "posted": "2026-11-01",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7967,7 +7761,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7980,7 +7774,7 @@
    "loc": "Cologne, Dusseldorf, Frankfurt, Hamburg, Munich, Stuttgart (Germany, Germany, Germany, Germany, Germany, Germany)",
    "loc_status": "eu",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -7994,7 +7788,7 @@
    "loc_status": "unknown",
    "posted": "2026-07-13",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8007,7 +7801,7 @@
    "loc": "Madrid (Spain)",
    "loc_status": "eu",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8020,7 +7814,7 @@
    "loc": "Paris (France)",
    "loc_status": "eu",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8047,7 +7841,7 @@
    "loc_status": "eu",
    "posted": "2026-09-21",
    "first_seen": "2026-10-05T16:34:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8075,7 +7869,7 @@
    "loc_status": "eu",
    "posted": "2026-07-09",
    "first_seen": "2026-10-05T16:34:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8089,7 +7883,7 @@
    "loc_status": "eu",
    "posted": "2026-11-01",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8103,7 +7897,7 @@
    "loc_status": "eu",
    "posted": "2026-11-01",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8117,7 +7911,7 @@
    "loc_status": "eu",
    "posted": "2026-11-01",
    "first_seen": "2026-11-02T22:56:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8145,7 +7939,7 @@
    "loc_status": "eu",
    "posted": "2026-11-06",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8159,7 +7953,20 @@
    "loc_status": "eu",
    "posted": "2026-11-09",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "mckinsey"
+  },
+  {
+   "key": "mckinsey:113284",
+   "co": "McKinsey / QuantumBlack",
+   "target": "quantumblack",
+   "big": true,
+   "title": "Summer Data Scientist Intern",
+   "url": "https://www.mckinsey.com/careers/search-jobs/jobs/summerdatascientistintern-113284",
+   "loc": "Paris (France)",
+   "loc_status": "eu",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "mckinsey"
   },
   {
@@ -8211,7 +8018,7 @@
    "loc": "Mercedes-Benz Plant Sindelfingen, Sindelfingen",
    "loc_status": "unknown",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sitemap"
   },
   {
@@ -8224,7 +8031,7 @@
    "loc": "Mercedes-Benz Plant Sindelfingen, Sindelfingen",
    "loc_status": "unknown",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sitemap"
   },
   {
@@ -8237,8 +8044,51 @@
    "loc": "Mercedes-Benz Plant Sindelfingen, Sindelfingen",
    "loc_status": "unknown",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sitemap"
+  },
+  {
+   "key": "meta:1954534635924920",
+   "co": "Meta",
+   "target": "meta",
+   "big": true,
+   "title": "Forward Deployed Engineer, Enterprise AI (EMEA)",
+   "url": "https://www.metacareers.com/jobs/1954534635924920/",
+   "loc": "Dublin, Ireland; London, UK",
+   "loc_status": "eu",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "meta",
+   "dept": "Enterprise Engineering"
+  },
+  {
+   "key": "meta:1182314127688102",
+   "co": "Meta",
+   "target": "meta",
+   "big": true,
+   "title": "Forward Deployed Engineer, Enterprise AI (EMEA)",
+   "url": "https://www.metacareers.com/jobs/1182314127688102/",
+   "loc": "Dublin, Ireland; London, UK",
+   "loc_status": "eu",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "meta",
+   "dept": "Enterprise Engineering"
+  },
+  {
+   "key": "meta:2176103592946953",
+   "co": "Meta",
+   "target": "meta",
+   "big": true,
+   "title": "Hardware Engineer, AI Accelerator Module Design",
+   "url": "https://www.metacareers.com/jobs/2176103592946953/",
+   "loc_status": "unknown",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "meta",
+   "dept": "AI Infrastructure, Data Center, Infrastructure"
   },
   {
    "key": "meta:2316600655751692",
@@ -8251,7 +8101,7 @@
    "loc_status": "eu",
    "posted": "2026-09-10",
    "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Software Engineering"
   },
@@ -8266,7 +8116,7 @@
    "loc_status": "eu",
    "posted": "2026-09-02",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Artificial Intelligence, Advertising Technology, AI Infrastructure, AI Research, Software Engineering"
   },
@@ -8281,7 +8131,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Software Engineering"
   },
@@ -8296,7 +8146,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Artificial Intelligence, Enterprise Engineering, Facebook, Generative AI"
   },
@@ -8311,7 +8161,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-22T18:55:45Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Infrastructure, AI Research, Research"
   },
@@ -8326,7 +8176,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research"
   },
@@ -8341,7 +8191,7 @@
    "loc_status": "eu",
    "posted": "2026-10-28",
    "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research"
   },
@@ -8356,7 +8206,7 @@
    "loc_status": "eu",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Advertising Technology, AI Research, Artificial Intelligence, Generative AI, Research, Software Engineering"
   },
@@ -8371,7 +8221,7 @@
    "loc_status": "eu",
    "posted": "2026-10-24",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research, University Grad - PhD & Postdoc"
   },
@@ -8386,7 +8236,7 @@
    "loc_status": "eu",
    "posted": "2026-10-24",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research, University Grad - PhD & Postdoc"
   },
@@ -8401,7 +8251,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research, Artificial Intelligence, Generative AI, Research, Internship - Engineering, Tech & Design"
   },
@@ -8416,7 +8266,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research"
   },
@@ -8431,7 +8281,7 @@
    "loc_status": "eu",
    "posted": "2026-01-30",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research"
   },
@@ -8446,7 +8296,7 @@
    "loc_status": "eu",
    "posted": "2026-07-23",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research"
   },
@@ -8461,7 +8311,7 @@
    "loc_status": "eu",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research"
   },
@@ -8476,7 +8326,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Artificial Intelligence, AI Infrastructure, Security"
   },
@@ -8491,7 +8341,7 @@
    "loc_status": "eu",
    "posted": "2026-09-22",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Advertising Technology, Artificial Intelligence, Facebook, Generative AI, Sales & Marketing, Security, Software Engineering, Technical Program Management"
   },
@@ -8506,7 +8356,7 @@
    "loc_status": "eu",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Software Engineering"
   },
@@ -8521,7 +8371,7 @@
    "loc_status": "eu",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Software Engineering"
   },
@@ -8536,7 +8386,7 @@
    "loc_status": "eu",
    "posted": "2025-06-10",
    "first_seen": "2026-10-21T19:01:32Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Software Engineering"
   },
@@ -8551,7 +8401,7 @@
    "loc_status": "eu",
    "posted": "2026-09-25",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "Software Engineering"
   },
@@ -8566,7 +8416,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Infrastructure, Software Engineering"
   },
@@ -8581,9 +8431,23 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "meta",
    "dept": "AI Research, AR/VR, Artificial Intelligence, Facebook Reality Labs, Research"
+  },
+  {
+   "key": "microsoft:1970393557106763",
+   "co": "Microsoft",
+   "target": "microsoft",
+   "big": true,
+   "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106763",
+   "loc": "Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge",
+   "loc_status": "eu",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "eightfold"
   },
   {
    "key": "microsoft:1970393557070382",
@@ -8596,7 +8460,7 @@
    "loc_status": "eu",
    "posted": "2026-11-11",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8610,7 +8474,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27T23:03:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8624,21 +8488,7 @@
    "loc_status": "eu",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "eightfold"
-  },
-  {
-   "key": "microsoft:1970393557008004",
-   "co": "Microsoft",
-   "target": "microsoft",
-   "big": true,
-   "title": "Digital Solution Area Specialist - AI Business Process",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557008004",
-   "loc": "France, Multiple Locations, Multiple Locations; Ireland, Dublin, Dublin; FR; Dublin, D, IE",
-   "loc_status": "eu",
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8652,7 +8502,7 @@
    "loc_status": "eu",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8666,7 +8516,7 @@
    "loc_status": "eu",
    "posted": "2026-11-27",
    "first_seen": "2026-11-27T23:03:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8680,7 +8530,7 @@
    "loc_status": "eu",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8694,7 +8544,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8708,7 +8558,7 @@
    "loc_status": "eu",
    "posted": "2026-11-24",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8722,7 +8572,7 @@
    "loc_status": "eu",
    "posted": "2026-08-28",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8736,7 +8586,7 @@
    "loc_status": "eu",
    "posted": "2026-08-12",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8750,7 +8600,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8764,7 +8614,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8778,7 +8628,7 @@
    "loc_status": "eu",
    "posted": "2026-08-13",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -8792,7 +8642,7 @@
    "loc_status": "eu",
    "posted": "2026-07-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8806,7 +8656,7 @@
    "loc_status": "eu",
    "posted": "2026-06-24",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8820,7 +8670,7 @@
    "loc_status": "eu",
    "posted": "2026-07-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8834,7 +8684,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8848,7 +8698,7 @@
    "loc_status": "eu",
    "posted": "2026-09-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8862,7 +8712,7 @@
    "loc_status": "eu",
    "posted": "2026-09-04",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8876,7 +8726,7 @@
    "loc_status": "eu",
    "posted": "2026-09-04",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8890,7 +8740,7 @@
    "loc_status": "eu",
    "posted": "2026-07-03",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8904,7 +8754,7 @@
    "loc_status": "eu",
    "posted": "2026-09-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8918,7 +8768,7 @@
    "loc_status": "eu",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8926,13 +8776,13 @@
    "co": "Mistral AI",
    "target": "mistral",
    "big": true,
-   "title": "Applied AI Engineer, Prototyping",
+   "title": "Applied AI Engineer, Prototyping, Paris",
    "url": "https://jobs.ashbyhq.com/mistral.ai/52e1cc10-dfe0-4361-81c1-227f70f61e20",
-   "loc": "Paris; Singapore (France)",
+   "loc": "Paris (France)",
    "loc_status": "eu",
    "posted": "2026-08-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8946,7 +8796,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8960,7 +8810,7 @@
    "loc_status": "eu",
    "posted": "2026-07-09",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8974,7 +8824,7 @@
    "loc_status": "eu",
    "posted": "2026-09-14",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -8988,7 +8838,7 @@
    "loc_status": "eu",
    "posted": "2026-10-09",
    "first_seen": "2026-10-10T09:46:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9002,7 +8852,7 @@
    "loc_status": "eu",
    "posted": "2026-06-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9016,7 +8866,7 @@
    "loc_status": "eu",
    "posted": "2026-07-03",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9030,7 +8880,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9044,7 +8894,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9058,7 +8908,7 @@
    "loc_status": "eu",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9072,7 +8922,7 @@
    "loc_status": "eu",
    "posted": "2026-07-29",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9086,7 +8936,7 @@
    "loc_status": "eu",
    "posted": "2026-07-08",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9100,7 +8950,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9114,7 +8964,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-07T10:12:29Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9128,7 +8978,7 @@
    "loc_status": "eu",
    "posted": "2026-09-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9142,7 +8992,7 @@
    "loc_status": "eu",
    "posted": "2026-10-08",
    "first_seen": "2026-10-09T10:29:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9156,7 +9006,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9170,7 +9020,7 @@
    "loc_status": "eu",
    "posted": "2026-07-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9184,7 +9034,7 @@
    "loc_status": "eu",
    "posted": "2026-09-04",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9198,7 +9048,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-07T10:12:29Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9212,7 +9062,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9226,7 +9076,7 @@
    "loc_status": "eu",
    "posted": "2026-09-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9240,7 +9090,7 @@
    "loc_status": "eu",
    "posted": "2026-10-16",
    "first_seen": "2026-10-16T18:29:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9254,7 +9104,7 @@
    "loc_status": "eu",
    "posted": "2026-10-29",
    "first_seen": "2026-10-29T19:56:03Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9268,7 +9118,7 @@
    "loc_status": "eu",
    "posted": "2026-10-16",
    "first_seen": "2026-10-16T18:29:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9282,7 +9132,7 @@
    "loc_status": "eu",
    "posted": "2026-07-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9783,7 +9633,7 @@
    "loc_status": "eu",
    "posted": "2026-10-21",
    "first_seen": "2026-10-21T19:01:32Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "oracle"
   },
   {
@@ -9797,7 +9647,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "oracle"
   },
   {
@@ -9881,7 +9731,7 @@
    "loc_status": "eu",
    "posted": "2026-01-12",
    "first_seen": "2026-10-14T08:29:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9895,7 +9745,7 @@
    "loc_status": "eu",
    "posted": "2026-08-24",
    "first_seen": "2026-10-14T08:29:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9909,7 +9759,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9923,7 +9773,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9937,7 +9787,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9951,7 +9801,7 @@
    "loc_status": "eu",
    "posted": "2026-09-23",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9965,7 +9815,7 @@
    "loc_status": "eu",
    "posted": "2026-09-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9979,7 +9829,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-10-13T21:45:29Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -9993,7 +9843,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T09:39:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10007,7 +9857,7 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10021,7 +9871,7 @@
    "loc_status": "eu",
    "posted": "2026-09-14",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10035,7 +9885,7 @@
    "loc_status": "eu",
    "posted": "2026-11-09",
    "first_seen": "2026-11-09T23:38:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10049,7 +9899,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10063,7 +9913,7 @@
    "loc_status": "eu",
    "posted": "2026-01-13",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10077,7 +9927,7 @@
    "loc_status": "eu",
    "posted": "2026-04-08",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10091,7 +9941,7 @@
    "loc_status": "eu",
    "posted": "2026-04-13",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10105,7 +9955,7 @@
    "loc_status": "eu",
    "posted": "2026-08-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10119,7 +9969,7 @@
    "loc_status": "eu",
    "posted": "2026-10-08",
    "first_seen": "2026-10-09T10:29:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10133,7 +9983,7 @@
    "loc_status": "eu",
    "posted": "2025-07-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10147,7 +9997,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10161,7 +10011,7 @@
    "loc_status": "eu",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10175,7 +10025,7 @@
    "loc_status": "eu",
    "posted": "2026-08-12",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10189,7 +10039,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-07T10:12:29Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10203,7 +10053,7 @@
    "loc_status": "eu",
    "posted": "2025-03-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10217,7 +10067,7 @@
    "loc_status": "eu",
    "posted": "2026-04-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10231,7 +10081,7 @@
    "loc_status": "eu",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10245,7 +10095,7 @@
    "loc_status": "eu",
    "posted": "2026-09-18",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10259,7 +10109,7 @@
    "loc_status": "eu",
    "posted": "2025-03-31",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10273,7 +10123,7 @@
    "loc_status": "eu",
    "posted": "2026-09-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10287,7 +10137,7 @@
    "loc_status": "eu",
    "posted": "2026-06-03",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10301,7 +10151,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10315,7 +10165,7 @@
    "loc_status": "eu",
    "posted": "2026-06-15",
    "first_seen": "2026-10-21T19:01:32Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10329,7 +10179,7 @@
    "loc_status": "eu",
    "posted": "2026-10-16",
    "first_seen": "2026-10-17T17:35:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10343,7 +10193,7 @@
    "loc_status": "eu",
    "posted": "2026-10-23",
    "first_seen": "2026-10-23T18:47:14Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10357,7 +10207,7 @@
    "loc_status": "eu",
    "posted": "2026-09-05",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10371,7 +10221,7 @@
    "loc_status": "eu",
    "posted": "2026-08-27",
    "first_seen": "2026-10-23T18:47:14Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10385,7 +10235,7 @@
    "loc_status": "eu",
    "posted": "2025-12-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10399,7 +10249,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10482,7 +10332,7 @@
    "loc_status": "eu",
    "posted": "2026-11-15",
    "first_seen": "2026-11-15T20:00:39Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10495,7 +10345,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -10508,7 +10358,7 @@
    "loc_status": "eu",
    "posted": "2026-11-05",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -10521,7 +10371,7 @@
    "loc_status": "eu",
    "posted": "2026-08-06",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -10534,7 +10384,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -10547,7 +10397,7 @@
    "loc_status": "eu",
    "posted": "2026-10-01",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -10561,7 +10411,7 @@
    "loc_status": "eu",
    "posted": "2026-09-17",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -10575,7 +10425,7 @@
    "loc_status": "eu",
    "posted": "2026-10-06",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -10589,7 +10439,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -10603,7 +10453,7 @@
    "loc_status": "eu",
    "posted": "2026-10-23",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -10617,7 +10467,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10631,7 +10481,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10645,7 +10495,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10659,7 +10509,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10673,7 +10523,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10687,7 +10537,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10701,7 +10551,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10715,7 +10565,7 @@
    "loc_status": "eu",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19T20:17:15Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10729,7 +10579,7 @@
    "loc_status": "eu",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10743,7 +10593,7 @@
    "loc_status": "eu",
    "posted": "2026-06-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10757,7 +10607,7 @@
    "loc_status": "eu",
    "posted": "2025-09-26",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10771,7 +10621,7 @@
    "loc_status": "eu",
    "posted": "2026-06-25",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10785,7 +10635,7 @@
    "loc_status": "eu",
    "posted": "2025-09-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10799,7 +10649,7 @@
    "loc_status": "eu",
    "posted": "2025-01-15",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10813,7 +10663,7 @@
    "loc_status": "eu",
    "posted": "2026-07-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10826,7 +10676,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10839,7 +10689,7 @@
    "loc_status": "eu",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10852,7 +10702,7 @@
    "loc_status": "eu",
    "posted": "2026-09-15",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10865,7 +10715,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -10879,7 +10729,7 @@
    "loc_status": "eu",
    "posted": "2026-07-17",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -10907,7 +10757,7 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-03T20:41:41Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -10935,7 +10785,7 @@
    "loc_status": "eu",
    "posted": "2026-11-13",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -10949,7 +10799,7 @@
    "loc_status": "eu",
    "posted": "2026-10-20",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -10963,7 +10813,7 @@
    "loc_status": "eu",
    "posted": "2026-11-12",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -10977,7 +10827,7 @@
    "loc_status": "eu",
    "posted": "2026-11-20",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11135,6 +10985,20 @@
    "ats": "workday"
   },
   {
+   "key": "st:563637173744968",
+   "co": "STMicroelectronics",
+   "target": "st",
+   "big": true,
+   "title": "CDI - Ingénieur Data Scientist F/H",
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173744968",
+   "loc": "Crolles, France",
+   "loc_status": "eu",
+   "posted": "2026-11-12",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "eightfold"
+  },
+  {
    "key": "st:563637173605035",
    "co": "STMicroelectronics",
    "target": "st",
@@ -11145,7 +11009,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-11-09T23:38:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11173,7 +11037,7 @@
    "loc_status": "eu",
    "posted": "2026-03-30",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11187,7 +11051,7 @@
    "loc_status": "eu",
    "posted": "2026-03-31",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11201,7 +11065,7 @@
    "loc_status": "eu",
    "posted": "2026-09-08",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11215,7 +11079,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11229,7 +11093,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11243,7 +11107,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11257,7 +11121,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11271,7 +11135,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11285,7 +11149,7 @@
    "loc_status": "eu",
    "posted": "2026-10-13",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11331,20 +11195,6 @@
    "ats": "eightfold"
   },
   {
-   "key": "st:563637173633662",
-   "co": "STMicroelectronics",
-   "target": "st",
-   "big": true,
-   "title": "STAGE - IA pour la calibration de modèles d’interconnexion - F/H",
-   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173633662",
-   "loc": "Crolles, France",
-   "loc_status": "eu",
-   "posted": "2026-10-12",
-   "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-20T01:36:46Z",
-   "ats": "eightfold"
-  },
-  {
    "key": "st:563637173707139",
    "co": "STMicroelectronics",
    "target": "st",
@@ -11355,7 +11205,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11369,7 +11219,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11383,7 +11233,7 @@
    "loc_status": "eu",
    "posted": "2026-11-03",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11397,7 +11247,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11411,7 +11261,7 @@
    "loc_status": "eu",
    "posted": "2026-10-09",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11425,7 +11275,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11453,7 +11303,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11467,7 +11317,7 @@
    "loc_status": "eu",
    "posted": "2026-10-09",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11481,7 +11331,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11495,7 +11345,7 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "eightfold"
   },
   {
@@ -11521,7 +11371,7 @@
    "loc": "Paris, France",
    "loc_status": "eu",
    "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11534,7 +11384,7 @@
    "loc": "Paris, France",
    "loc_status": "eu",
    "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11547,7 +11397,7 @@
    "loc": "Paris, France",
    "loc_status": "eu",
    "first_seen": "2026-11-04T20:59:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11560,7 +11410,7 @@
    "loc": "Barcelona, Spain",
    "loc_status": "eu",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11573,7 +11423,7 @@
    "loc": "Barcelona, Spain",
    "loc_status": "eu",
    "first_seen": "2026-10-30T19:46:26Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11599,7 +11449,7 @@
    "loc": "Waterford, Ireland",
    "loc_status": "eu",
    "first_seen": "2026-11-06T20:38:59Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11625,7 +11475,7 @@
    "loc": "Barcelona, Spain",
    "loc_status": "eu",
    "first_seen": "2026-10-05T15:12:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -11664,7 +11514,7 @@
    "loc": "Congleton - Cheshire East - United Kingdom",
    "loc_status": "eu",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11677,7 +11527,7 @@
    "loc": "Alfragide - Lisboa - Portugal",
    "loc_status": "eu",
    "first_seen": "2026-10-13T16:44:58Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11690,7 +11540,7 @@
    "loc": "Rotterdam",
    "loc_status": "eu",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11768,20 +11618,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "avature"
-  },
-  {
-   "key": "siemens:520591",
-   "co": "Siemens",
-   "target": "siemens",
-   "big": true,
-   "title": "Diploma Trainee Engineer",
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/520591",
-   "loc": "Goa",
-   "loc_status": "unknown",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-20T01:36:46Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11794,7 +11631,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11807,7 +11644,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11820,7 +11657,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-25T23:24:17Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11837,19 +11674,6 @@
    "ats": "avature"
   },
   {
-   "key": "siemens:489260",
-   "co": "Siemens",
-   "target": "siemens",
-   "big": true,
-   "title": "Financial Analyst – FP&A & Data Science",
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/489260",
-   "loc": "Multiple Locations",
-   "loc_status": "unknown",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-20T01:36:46Z",
-   "ats": "avature"
-  },
-  {
    "key": "siemens:530130",
    "co": "Siemens",
    "target": "siemens",
@@ -11859,20 +11683,7 @@
    "loc": "Den Haag - Zuid-Holland - Netherlands",
    "loc_status": "eu",
    "first_seen": "2026-11-20T22:02:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "avature"
-  },
-  {
-   "key": "siemens:524244",
-   "co": "Siemens",
-   "target": "siemens",
-   "big": true,
-   "title": "Industrial Edge Integration Engineer - Physical AI hub, Kitchener",
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524244",
-   "loc": "Kitchener",
-   "loc_status": "unknown",
-   "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-20T22:02:24Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11885,7 +11696,7 @@
    "loc": "Amadora - Lisboa - Portugal",
    "loc_status": "eu",
    "first_seen": "2026-11-13T21:03:52Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11898,7 +11709,7 @@
    "loc": "Ostrava - Moravskoslezsky kraj - Czechia",
    "loc_status": "eu",
    "first_seen": "2026-11-05T21:16:36Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11911,7 +11722,7 @@
    "loc": "Kitchener",
    "loc_status": "unknown",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11924,7 +11735,7 @@
    "loc": "Goa",
    "loc_status": "unknown",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11937,7 +11748,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11950,7 +11761,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11963,7 +11774,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11976,7 +11787,20 @@
    "loc": "Munich",
    "loc_status": "eu",
    "first_seen": "2026-11-24T23:41:07Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "avature"
+  },
+  {
+   "key": "siemens:530087",
+   "co": "Siemens",
+   "target": "siemens",
+   "big": true,
+   "title": "Research Scientist – Large Language Models & Reasoning (f/m/d)",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530087",
+   "loc": "Berlin - Berlin - Germany",
+   "loc_status": "eu",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -11989,7 +11813,7 @@
    "loc": "Kitchener",
    "loc_status": "unknown",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -12002,7 +11826,7 @@
    "loc": "Kitchener",
    "loc_status": "unknown",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -12080,7 +11904,7 @@
    "loc": "Troy",
    "loc_status": "unknown",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -12119,7 +11943,7 @@
    "loc": "Multiple Locations",
    "loc_status": "unknown",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -12160,7 +11984,7 @@
    "loc_status": "eu",
    "posted": "2026-09-29",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12173,7 +11997,7 @@
    "loc_status": "eu",
    "posted": "2026-09-29",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12186,7 +12010,7 @@
    "loc_status": "eu",
    "posted": "2025-09-08",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12199,7 +12023,7 @@
    "loc_status": "eu",
    "posted": "2025-09-08",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12213,7 +12037,7 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12226,7 +12050,7 @@
    "loc_status": "unknown",
    "posted": "2026-11-11",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12239,7 +12063,7 @@
    "loc_status": "unknown",
    "posted": "2026-11-11",
    "first_seen": "2026-11-12T21:38:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12252,21 +12076,7 @@
    "loc_status": "unknown",
    "posted": "2026-11-18",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "sf_rss"
-  },
-  {
-   "key": "sonova:1436636333",
-   "co": "Sonova",
-   "target": "sonova",
-   "big": true,
-   "title": "Software Engineer Embedded AI (m/f/d)",
-   "url": "https://jobs.sonova.com/job/Staefa-Software-Engineer-Embedded-AI-%28mfd%29/1436636333/",
-   "loc": "Staefa, Switzerland",
-   "loc_status": "eu",
-   "posted": "2026-09-14",
-   "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-20T01:36:46Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12308,7 +12118,7 @@
    "loc_status": "eu",
    "posted": "2026-10-22",
    "first_seen": "2026-10-23T18:47:14Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12322,7 +12132,7 @@
    "loc_status": "eu",
    "posted": "2026-10-23",
    "first_seen": "2026-10-23T18:47:14Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12336,7 +12146,7 @@
    "loc_status": "eu",
    "posted": "2026-07-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -12349,7 +12159,7 @@
    "loc_status": "eu",
    "posted": "2026-10-07",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -12362,7 +12172,7 @@
    "loc_status": "eu",
    "posted": "2026-08-31",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -12375,7 +12185,7 @@
    "loc_status": "eu",
    "posted": "2026-08-31",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -12388,7 +12198,7 @@
    "loc_status": "eu",
    "posted": "2026-08-31",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -12401,7 +12211,7 @@
    "loc_status": "eu",
    "posted": "2026-08-31",
    "first_seen": "2026-10-13T10:12:22Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "greenhouse"
   },
   {
@@ -12414,7 +12224,7 @@
    "loc": "Zurich, Zurich, CH",
    "loc_status": "eu",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -12427,7 +12237,20 @@
    "loc": "Bratislava, SK",
    "loc_status": "eu",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "links"
+  },
+  {
+   "key": "swissre:1461830733",
+   "co": "Swiss Re",
+   "target": "swissre",
+   "big": true,
+   "title": "Data Scientist Intern,",
+   "url": "https://www.swissre.com/careers/job/Data-Scientist-Intern/1461830733",
+   "loc": "Bratislava, SK",
+   "loc_status": "eu",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -12440,7 +12263,20 @@
    "loc": "Zurich, Zurich, CH",
    "loc_status": "eu",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "links"
+  },
+  {
+   "key": "swissre:1461584133",
+   "co": "Swiss Re",
+   "target": "swissre",
+   "big": true,
+   "title": "Quantitative Risk Analyst - Graduate,",
+   "url": "https://www.swissre.com/careers/job/Quantitative-Risk-Analyst-Graduate/1461584133",
+   "loc": "London, GB",
+   "loc_status": "eu",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -12453,7 +12289,7 @@
    "loc": "Bratislava, SK",
    "loc_status": "eu",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -12465,7 +12301,7 @@
    "loc": "Moreira, Portugal",
    "loc_status": "eu",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "radancy"
   },
   {
@@ -12483,20 +12319,6 @@
    "ats": "sf_rss"
   },
   {
-   "key": "telefonica:1455951333",
-   "co": "Telefónica",
-   "target": "telefonica",
-   "big": true,
-   "title": "BECARIO SOFTWARE ENGINEER AI SOC",
-   "url": "https://jobs.telefonica.com/job/MADRID-BECARIO-SOFTWARE-ENGINEER-AI-SOC/1455951333/",
-   "loc": "MADRID, ES",
-   "loc_status": "eu",
-   "posted": "2026-11-10",
-   "first_seen": "2026-11-10T21:05:01Z",
-   "last_seen": "2026-11-20T01:36:46Z",
-   "ats": "sf_rss"
-  },
-  {
    "key": "telefonica:1458156433",
    "co": "Telefónica",
    "target": "telefonica",
@@ -12507,7 +12329,7 @@
    "loc_status": "eu",
    "posted": "2026-11-17",
    "first_seen": "2026-11-17T22:43:28Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12521,7 +12343,7 @@
    "loc_status": "eu",
    "posted": "2026-11-19",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12535,7 +12357,7 @@
    "loc_status": "eu",
    "posted": "2026-11-07",
    "first_seen": "2026-11-07T19:09:33Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12549,7 +12371,7 @@
    "loc_status": "eu",
    "posted": "2026-09-30",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -12562,7 +12384,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-14T19:00:54Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12575,7 +12397,7 @@
    "loc_status": "eu",
    "posted": "2026-10-14",
    "first_seen": "2026-10-14T19:00:54Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12588,7 +12410,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12601,20 +12423,20 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
    "key": "tether:2762204",
    "co": "Tether",
    "big": false,
-   "title": "AI Research Engineer (Kernel & Inference Optimization) - 100% Remote Worldwide",
+   "title": "AI Research Engineer (Kernel & Inference Research) - 100% Remote Worldwide",
    "url": "https://tether.recruitee.com/o/ai-research-engineer-kernel-inference-optimization-100-remoteworldwide",
    "loc": "Remote job, Andorra · remote",
    "loc_status": "unknown",
    "posted": "2026-09-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12627,7 +12449,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12640,7 +12462,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12653,7 +12475,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12666,7 +12488,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12679,7 +12501,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12692,7 +12514,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12705,7 +12527,7 @@
    "loc_status": "eu",
    "posted": "2026-10-12",
    "first_seen": "2026-10-12T10:43:57Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12718,7 +12540,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12731,7 +12553,7 @@
    "loc_status": "eu",
    "posted": "2026-05-19",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12744,7 +12566,7 @@
    "loc_status": "eu",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12757,7 +12579,7 @@
    "loc_status": "eu",
    "posted": "2026-11-26",
    "first_seen": "2026-11-26T23:24:21Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12770,7 +12592,7 @@
    "loc_status": "eu",
    "posted": "2026-06-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12783,7 +12605,7 @@
    "loc_status": "eu",
    "posted": "2026-06-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12796,7 +12618,7 @@
    "loc_status": "eu",
    "posted": "2026-06-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12809,7 +12631,7 @@
    "loc_status": "eu",
    "posted": "2026-06-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12822,7 +12644,7 @@
    "loc_status": "eu",
    "posted": "2026-06-11",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12835,7 +12657,7 @@
    "loc_status": "eu",
    "posted": "2026-08-10",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12848,7 +12670,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12861,7 +12683,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12874,7 +12696,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12887,7 +12709,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12900,7 +12722,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12913,7 +12735,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12926,7 +12748,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12939,7 +12761,7 @@
    "loc_status": "eu",
    "posted": "2026-10-15",
    "first_seen": "2026-10-15T18:45:16Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -12952,7 +12774,7 @@
    "loc_status": "eu",
    "posted": "2025-11-27",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "recruitee"
   },
   {
@@ -15513,20 +15335,7 @@
    "loc_status": "eu",
    "posted": "2026-09-25",
    "first_seen": "2026-10-20T18:48:51Z",
-   "last_seen": "2026-11-29T21:58:09Z",
-   "ats": "lever"
-  },
-  {
-   "key": "tomtom:f41b80ee-984f-4e71-9cb7-869900e34249",
-   "co": "TomTom",
-   "big": true,
-   "title": "Applied Scientist",
-   "url": "https://jobs.eu.lever.co/tomtom/f41b80ee-984f-4e71-9cb7-869900e34249",
-   "loc": "Madrid, Spain; Lodz, Poland (ES)",
-   "loc_status": "eu",
-   "posted": "2026-09-29",
-   "first_seen": "2026-10-28T19:57:43Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -15539,7 +15348,7 @@
    "loc_status": "eu",
    "posted": "2026-09-25",
    "first_seen": "2026-11-18T22:25:38Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "lever"
   },
   {
@@ -15552,7 +15361,7 @@
    "loc": "Austria , Vienna People & Culture Full-time/Part-time",
    "loc_status": "eu",
    "first_seen": "2026-11-11T21:38:49Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "avature"
   },
   {
@@ -15678,7 +15487,7 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -15692,7 +15501,7 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -15706,7 +15515,7 @@
    "loc_status": "eu",
    "posted": "2026-10-26",
    "first_seen": "2026-10-26T20:12:56Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -15720,7 +15529,7 @@
    "loc_status": "eu",
    "posted": "2026-10-02",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -15734,7 +15543,7 @@
    "loc_status": "eu",
    "posted": "2026-10-05",
    "first_seen": "2026-10-05T15:12:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "ashby"
   },
   {
@@ -15748,7 +15557,7 @@
    "loc_status": "eu",
    "posted": "2026-02-18",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workable"
   },
   {
@@ -15762,8 +15571,20 @@
    "loc_status": "eu",
    "posted": "2026-10-27",
    "first_seen": "2026-10-28T09:12:08Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "workable"
+  },
+  {
+   "key": "zalando:2726373",
+   "co": "Zalando",
+   "target": "zalando",
+   "big": true,
+   "title": "Algorithmic Software Engineer - Junior/Mid-Level (All Genders)",
+   "url": "https://jobs.zalando.com/en/jobs/2726373-Algorithmic-Software-Engineer---Junior%2FMid-Level-(",
+   "loc_status": "unknown",
+   "first_seen": "2026-12-01T05:17:29Z",
+   "last_seen": "2026-12-01T05:17:29Z",
+   "ats": "links"
   },
   {
    "key": "zalando:2726354",
@@ -15774,7 +15595,7 @@
    "url": "https://jobs.zalando.com/en/jobs/2726354-Applied-Scientist---Size-%26-Fit-(all-genders)",
    "loc_status": "unknown",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -15786,7 +15607,7 @@
    "url": "https://jobs.zalando.com/en/jobs/2725723-Machine-Learning-Engineer-(all-genders)",
    "loc_status": "unknown",
    "first_seen": "2026-11-16T23:34:24Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -15798,7 +15619,7 @@
    "url": "https://jobs.zalando.com/en/jobs/2726432-Research-Engineer-(Applied-Scientist)---Team-Paste",
    "loc_status": "unknown",
    "first_seen": "2026-11-19T22:30:19Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "links"
   },
   {
@@ -15812,7 +15633,7 @@
    "loc_status": "eu",
    "posted": "2026-10-01",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -15840,7 +15661,7 @@
    "loc_status": "eu",
    "posted": "2026-11-23",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -15868,7 +15689,7 @@
    "loc_status": "eu",
    "posted": "2026-11-23",
    "first_seen": "2026-11-24T01:57:02Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -15882,7 +15703,7 @@
    "loc_status": "eu",
    "posted": "2026-09-14",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -15896,7 +15717,7 @@
    "loc_status": "eu",
    "posted": "2026-10-21",
    "first_seen": "2026-10-21T19:01:32Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "sf_rss"
   },
   {
@@ -15923,7 +15744,7 @@
    "loc_status": "eu",
    "posted": "2025-07-04",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "gem"
   },
   {
@@ -15936,7 +15757,7 @@
    "loc_status": "eu",
    "posted": "2025-05-28",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "gem"
   },
   {
@@ -15949,7 +15770,7 @@
    "loc_status": "eu",
    "posted": "2026-06-01",
    "first_seen": "2026-10-05T10:39:12Z",
-   "last_seen": "2026-11-29T21:58:09Z",
+   "last_seen": "2026-12-01T05:17:29Z",
    "ats": "gem"
   }
  ]
