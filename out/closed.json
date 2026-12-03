@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T16:57:18Z",
+ "generated": "2026-12-03T20:11:53Z",
  "days": 14,
- "count": 223,
+ "count": 226,
  "items": [
   {
    "key": "sonar:13148e9e-7cb4-4c19-ab5d-e1f5dc352ae0",
@@ -3535,6 +3535,56 @@
    "last_seen": "2026-12-02T12:46:00Z",
    "ats": "smartrecruiters",
    "closed_at": "2026-12-03T16:57:18Z",
+   "reason": "not listed anymore"
+  },
+  {
+   "key": "apple:200692642",
+   "co": "Apple",
+   "target": "apple",
+   "big": true,
+   "title": "Internship - Machine Learning Research (recurrent models | generative models | interpretability)",
+   "url": "https://jobs.apple.com/en-gb/details/REQ-200692642/internship-machine-learning-research-recurrent-models-generative-models-interpretability",
+   "loc": "Barcelona (Spain)",
+   "loc_status": "eu",
+   "posted": "2026-11-02",
+   "first_seen": "2026-11-02T22:56:08Z",
+   "last_seen": "2026-12-03T16:57:18Z",
+   "ats": "apple",
+   "dept": "Machine Learning and AI",
+   "level": "Intern S4 – Intern S5",
+   "closed_at": "2026-12-03T20:11:53Z",
+   "reason": "not listed anymore"
+  },
+  {
+   "key": "google-eu:111941002389791430",
+   "co": "Google",
+   "target": "deepmind",
+   "big": true,
+   "title": "Forward Deployed Engineer, Google Cloud, GenAI",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/111941002389791430-forward-deployed-engineer-google-cloud-genai",
+   "loc": "Dublin, Ireland (IE)",
+   "loc_status": "eu",
+   "posted": "2026-09-14",
+   "first_seen": "2026-10-13T10:12:22Z",
+   "last_seen": "2026-12-03T16:57:18Z",
+   "ats": "google",
+   "closed_at": "2026-12-03T20:11:53Z",
+   "reason": "not listed anymore"
+  },
+  {
+   "key": "google-eu:87659706503307974",
+   "co": "Google",
+   "target": "deepmind",
+   "big": true,
+   "title": "Forward Deployed Engineer, Gen AI, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/87659706503307974-forward-deployed-engineer-gen-ai-google-cloud",
+   "loc": "London, UK (GB)",
+   "loc_status": "eu",
+   "posted": "2026-10-14",
+   "first_seen": "2026-10-14T19:00:54Z",
+   "last_seen": "2026-12-03T16:57:18Z",
+   "ats": "google",
+   "closed_at": "2026-12-03T20:11:53Z",
    "reason": "not listed anymore"
   }
  ]
