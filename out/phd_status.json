@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-02T14:36:47Z",
- "duration_s": 169,
+ "run_at": "2026-12-03T20:08:12Z",
+ "duration_s": 183,
  "sources": 55,
  "failed": [
   "abg",
   "dn-lowdataml"
  ],
  "blocked": [],
- "new": 41,
- "open": 855,
- "recent": 184,
+ "new": 45,
+ "open": 871,
+ "recent": 213,
  "candidates": null,
  "warnings": [],
  "coverage": {
@@ -27,32 +27,32 @@
    "ok": false,
    "error": "Gone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche",
    "trace": "ner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2142, in abg_list\n    html = http(\"POST\", \"https://www.abg.asso.fr/fr/candidatOffres/recherche\", expect=\"text\", headers=hdr,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 618, in http\n    raise Gone(f\"{r.status_code} {url}\")\nGone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche\n",
-   "secs": 2.8
+   "secs": 3.0
   },
   {
    "id": "at-nl",
    "co": "AcademicTransfer",
    "type": "academictransfer",
    "ok": true,
-   "raw": 46,
-   "matched": 33,
+   "raw": 49,
+   "matched": 35,
    "complete": false,
    "details": 0,
-   "secs": 169.3,
-   "new": 6,
-   "closed": 4
+   "secs": 182.5,
+   "new": 3,
+   "closed": 0
   },
   {
    "id": "boards-phd",
    "co": "Dottorati da LinkedIn, Indeed e altri portali",
    "type": "board_phd",
    "ok": true,
-   "raw": 835,
-   "matched": 538,
+   "raw": 861,
+   "matched": 557,
    "complete": true,
    "details": 0,
-   "secs": 0.2,
-   "new": 28,
+   "secs": 0.3,
+   "new": 39,
    "closed": 0
   },
   {
@@ -63,7 +63,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "id": "dn-aegis",
@@ -73,7 +73,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 0.9
   },
   {
    "id": "dn-biohybrite",
@@ -83,7 +83,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.2
+   "secs": 1.9
   },
   {
    "id": "dn-bridge-ai",
@@ -93,7 +93,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 1.2
   },
   {
    "id": "dn-bug-id",
@@ -103,7 +103,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 1.2
   },
   {
    "id": "dn-cafe-bio",
@@ -113,7 +113,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "id": "dn-capture",
@@ -123,7 +123,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.4
   },
   {
    "id": "dn-cavecore",
@@ -133,7 +133,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "id": "dn-cdtnet",
@@ -143,7 +143,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.5
   },
   {
    "id": "dn-combine",
@@ -153,7 +153,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.2
+   "secs": 4.1
   },
   {
    "id": "dn-diamond",
@@ -163,7 +163,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "id": "dn-elegance",
@@ -173,7 +173,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 3.4
   },
   {
    "id": "dn-elevate",
@@ -183,7 +183,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.4
+   "secs": 2.0
   },
   {
    "id": "dn-emanaire",
@@ -193,7 +193,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "id": "dn-endure",
@@ -203,8 +203,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2,
-   "new": 1
+   "secs": 1.3
   },
   {
    "id": "dn-evomg-dn",
@@ -214,7 +213,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.4
+   "secs": 4.6
   },
   {
    "id": "dn-fados",
@@ -224,7 +223,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 1.0
   },
   {
    "id": "dn-framebio",
@@ -234,7 +233,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.9
   },
   {
    "id": "dn-genaide",
@@ -244,7 +243,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.8
+   "secs": 0.8
   },
   {
    "id": "dn-genome",
@@ -274,7 +273,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "id": "dn-intros",
@@ -284,7 +283,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.4
   },
   {
    "id": "dn-istride",
@@ -294,7 +293,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.6
+   "secs": 2.5
   },
   {
    "id": "dn-justhealth",
@@ -304,7 +303,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "id": "dn-lowdataml",
@@ -313,7 +312,7 @@
    "ok": false,
    "error": "RuntimeError: GET https://lowdataml-dn.com/open-positions failed: ConnectionError: HTTPSConnectionPool(host='lowdataml-dn.com', port=443): Max retries exceeded with url: /open-positions (Caused by NewConnectionError(\"HTTPSConnection(host='lowdataml-dn.com', port=443): Failed to establish a new connection: [Errno ",
    "trace": "list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://lowdataml-dn.com/open-positions failed: ConnectionError: HTTPSConnectionPool(host='lowdataml-dn.com', port=443): Max retries exceeded with url: /open-positions (Caused by NewConnectionError(\"HTTPSConnection(host='lowdataml-dn.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))\n",
-   "secs": 14.8
+   "secs": 14.6
   },
   {
    "id": "dn-mediculous-remedy",
@@ -323,7 +322,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.9
   },
   {
    "id": "dn-met2adapt",
@@ -333,7 +332,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "id": "dn-mindnet",
@@ -343,7 +342,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 1.4
   },
   {
    "id": "dn-miningbrines",
@@ -353,7 +352,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.6
+   "secs": 2.2
   },
   {
    "id": "dn-mlcare",
@@ -373,7 +372,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 1.2
   },
   {
    "id": "dn-protaiomics",
@@ -383,7 +382,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.4
+   "secs": 3.3
   },
   {
    "id": "dn-realise",
@@ -403,7 +402,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 1.8
   },
   {
    "id": "dn-specx",
@@ -413,7 +412,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 1.7
   },
   {
    "id": "dn-spring",
@@ -433,7 +432,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.8
+   "secs": 2.1
   },
   {
    "id": "dn-trackaf",
@@ -453,7 +452,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 1.7
   },
   {
    "id": "dn-unchange",
@@ -463,7 +462,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.3,
+   "secs": 3.8,
    "new": 1
   },
   {
@@ -474,7 +473,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "id": "dn-wildbotics",
@@ -484,18 +483,18 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.9
   },
   {
    "id": "epfl-phd",
    "co": "EPFL",
    "type": "sf_rss",
    "ok": true,
-   "raw": 33,
+   "raw": 38,
    "matched": 6,
    "complete": false,
    "details": 0,
-   "secs": 3.1,
+   "secs": 3.2,
    "new": 0,
    "closed": 0
   },
@@ -504,12 +503,12 @@
    "co": "ETH Zurich",
    "type": "ethz",
    "ok": true,
-   "raw": 145,
+   "raw": 147,
    "matched": 29,
    "complete": true,
-   "details": 1,
-   "secs": 1.5,
-   "new": 1,
+   "details": 0,
+   "secs": 1.2,
+   "new": 0,
    "closed": 0
   },
   {
@@ -517,11 +516,11 @@
    "co": "Dottorati industriali (fonti aziendali)",
    "type": "industrial",
    "ok": true,
-   "raw": 37,
-   "matched": 37,
+   "raw": 38,
+   "matched": 38,
    "complete": true,
    "details": 0,
-   "secs": 0.0,
+   "secs": 0.1,
    "new": 1,
    "closed": 0
   },
@@ -534,8 +533,8 @@
    "matched": 22,
    "complete": true,
    "details": 0,
-   "secs": 2.2,
-   "new": 1,
+   "secs": 2.7,
+   "new": 0,
    "closed": 0
   },
   {
@@ -547,7 +546,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 1.0,
+   "secs": 1.1,
    "new": 0,
    "closed": 0
   },
@@ -559,7 +558,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.0
   },
   {
    "id": "ugent-phd",
@@ -570,7 +569,7 @@
    "matched": 8,
    "complete": true,
    "details": 0,
-   "secs": 0.9,
+   "secs": 2.1,
    "new": 0,
    "closed": 0
   },
@@ -579,11 +578,11 @@
    "co": "Università di Zurigo (UZH)",
    "type": "prospective",
    "ok": true,
-   "raw": 101,
-   "matched": 11,
+   "raw": 104,
+   "matched": 10,
    "complete": true,
    "details": 0,
-   "secs": 1.5,
+   "secs": 1.8,
    "new": 1,
    "closed": 2
   },
@@ -595,8 +594,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.4,
-   "new": 1
+   "secs": 0.4
   }
  ]
 }
