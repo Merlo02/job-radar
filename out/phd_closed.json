@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T00:43:55Z",
+ "generated": "2026-12-05T22:56:29Z",
  "days": 14,
- "count": 65,
+ "count": 66,
  "items": [
   {
    "key": "industrial:mercedes:243500",
@@ -1157,6 +1157,21 @@
    "kind": "academic",
    "closed_at": "2026-12-05T00:43:55Z",
    "reason": "not seen for 10+ days"
+  },
+  {
+   "key": "industrial:mercedes:245729",
+   "co": "Mercedes-Benz",
+   "big": true,
+   "title": "doktorand*in fur promotion ki gestutzte simulation and optimierung intelligenter logistiksysteme",
+   "url": "https://jobs.mercedes-benz.com/en/doktorand*in-fur-promotion-ki-gestutzte-simulation-and-optimierung-intelligenter-logistiksysteme-245729-mer0004a3n",
+   "loc": "Mercedes-Benz Plant Sindelfingen, Sindelfingen",
+   "loc_status": "unknown",
+   "first_seen": "2026-11-15T21:24:48Z",
+   "last_seen": "2026-12-05T00:43:55Z",
+   "ats": "industrial",
+   "kind": "industrial",
+   "closed_at": "2026-12-05T22:56:29Z",
+   "reason": "not listed anymore"
   }
  ]
 }
