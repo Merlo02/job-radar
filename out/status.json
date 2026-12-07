@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-05T22:04:09Z",
- "duration_s": 3092,
+ "run_at": "2026-12-06T22:09:10Z",
+ "duration_s": 8807,
  "sources": 152,
  "failed": [
   "abb",
@@ -38,59 +38,23 @@
  "blocked": [
   "landingjobs"
  ],
- "new": 295,
- "open": 1127,
- "recent": 107,
- "candidates": 44093,
+ "new": 233,
+ "open": 1118,
+ "recent": 104,
+ "candidates": 42648,
  "warnings": [
-  "bmw: 1 postings on LinkedIn/Indeed missing from its listing",
-  "bosch: 1 postings on LinkedIn/Indeed missing from its listing",
   "ecmwf: 0 postings",
-  "essilorluxottica: 1 postings on LinkedIn/Indeed missing from its listing",
   "instadeep: 0 postings",
   "lakera: 0 postings",
-  "linkedin: linkedin kept refusing (429): stopped after 1 of 10 searches",
-  "mckinsey: 1 postings on LinkedIn/Indeed missing from its listing",
+  "linkedin: linkedin kept refusing (429): stopped after 3 of 10 searches",
   "rivr: 0 postings",
   "siemens: 1 postings on LinkedIn/Indeed missing from its listing"
  ],
  "coverage": {
-  "board_postings": 47974,
-  "known_companies": 4072,
-  "duplicates": 8915,
+  "board_postings": 46107,
+  "known_companies": 3916,
+  "duplicates": 8461,
   "gaps": [
-   {
-    "src": "bmw",
-    "co": "BMW Group",
-    "title": "Praktikant Agentische KI in der mechanischen Fertigung (w/m/x)",
-    "loc": "Munich, Bavaria, Germany",
-    "url": "https://www.linkedin.com/jobs/view/4488962002",
-    "via": "linkedin"
-   },
-   {
-    "src": "mckinsey",
-    "co": "McKinsey & Company",
-    "title": "Praktikum als Fellow Intern - Tech & AI (m/w/d)",
-    "loc": "Munich, Bavaria, Germany",
-    "url": "https://www.linkedin.com/jobs/view/4475002098",
-    "via": "linkedin"
-   },
-   {
-    "src": "bosch",
-    "co": "Bosch",
-    "title": "Praktikum Human-AI Experience",
-    "loc": "Stuttgart, Baden-Württemberg, Germany",
-    "url": "https://www.linkedin.com/jobs/view/4497503100",
-    "via": "linkedin"
-   },
-   {
-    "src": "essilorluxottica",
-    "co": "EssilorLuxottica France",
-    "title": "STAGE - Ingénieur(e) Data Sciences (H/F)",
-    "loc": "Paris, France",
-    "url": "https://www.welcometothejungle.com/en/companies/essilorluxottica/jobs/stage-ingenieur-data-sciences-h-f_paris_EF_5w89yyr",
-    "via": "wttj"
-   },
    {
     "src": "siemens",
     "co": "SIEMENS FRANCE",
@@ -102,17 +66,8 @@
   ],
   "new_companies": [
    {
-    "co": "Jobgether",
-    "postings": 162,
-    "titles": [
-     "AI Developer",
-     "AI Developer",
-     "Software Engineer - AI Tooling"
-    ]
-   },
-   {
     "co": "Deloitte",
-    "postings": 161,
+    "postings": 158,
     "titles": [
      "GenAI Engineer | Hungary",
      "AI Engineer",
@@ -120,12 +75,21 @@
     ]
    },
    {
+    "co": "Jobgether",
+    "postings": 155,
+    "titles": [
+     "AI Developer",
+     "AI Developer",
+     "Software Engineer - AI Tooling"
+    ]
+   },
+   {
     "co": "Dassault Systèmes",
-    "postings": 148,
+    "postings": 146,
     "titles": [
      "Ingénieur Qualité IA – Ingénierie Mécanique (H/F)",
-     "Ingénieur développement AI Physique (H/F)",
-     "Ingénieur IA - 3DExperience Platform (F/H)"
+     "Ingénieur IA - 3DExperience Platform (F/H)",
+     "Ingénieur R&D – IA Générative & Modélisation 3D (F/H)"
     ]
    },
    {
@@ -141,23 +105,23 @@
     "co": "Sii Poland",
     "postings": 115,
     "titles": [
-     "AI Engineer – GenAI & Cloud (f/m/x)",
-     "AI Engineer – GenAI & Cloud (f/m/x)",
-     "AI Engineer – GenAI & Cloud (f/m/x)"
+     "Data Scientist with ML (f/m/x)",
+     "Data Scientist with ML (f/m/x)",
+     "Data Scientist with ML (f/m/x)"
     ]
    },
    {
     "co": "Groupe Talents Handicap",
     "postings": 107,
     "titles": [
-     "STAGE - Ingenieur IA - Donnees scientifiques (F/H)",
      "Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson",
-     "Développeur/Développeuse GenAI"
+     "Développeur/Développeuse GenAI",
+     "Business Developer Data / IA - Industrie - Le Plessis Robinson"
     ]
    },
    {
     "co": "NTT DATA Europe & Latam",
-    "postings": 99,
+    "postings": 98,
     "titles": [
      "AI Engineer (Python)",
      "AI Engineer (Python)",
@@ -168,23 +132,23 @@
     "co": "Alignerr",
     "postings": 89,
     "titles": [
-     "Machine Learning Engineer",
      "AI Penetration Testing Expert",
-     "AI Penetration Tester"
+     "AI Penetration Tester",
+     "Data Scientist (Masters)"
     ]
    },
    {
     "co": "Mistral",
-    "postings": 79,
+    "postings": 80,
     "titles": [
-     "ML Research Engineer – Large-Scale Training",
-     "Applied Scientist: Frontier AI for Cybersecurity",
-     "Applied Scientist, Frontier Cybersecurity AI"
+     "Applied Scientist / Research Engineer, EMEA — AI Pioneer",
+     "Applied AI Evaluation Engineer: LLM Benchmarks & Pipelines",
+     "Latency & Throughput AI Research Engineer (LLM Inference)"
     ]
    },
    {
     "co": "targetjobs UK",
-    "postings": 78,
+    "postings": 77,
     "titles": [
      "Quantitative Researcher - PhD Graduate (Europe)",
      "Graduate AI and Software Engineer - Automotive MPUs",
@@ -193,7 +157,7 @@
    },
    {
     "co": "EY",
-    "postings": 75,
+    "postings": 72,
     "titles": [
      "Data scientist - Machine Learning",
      "Data scientist - Machine Learning",
@@ -238,29 +202,11 @@
    },
    {
     "co": "SAP",
-    "postings": 57,
+    "postings": 58,
     "titles": [
      "Application AI Engineer",
      "Data Science Expert (CX) - Data Labs (m/f/d)",
-     "Limited employment up to 6 months (f/m/d) –Developer (w/m/d) – Agentic Foundation for SAP Cloud ALM Development & Operations"
-    ]
-   },
-   {
-    "co": "Orange",
-    "postings": 50,
-    "titles": [
-     "Data Scientist (m/ž)",
-     "Data Scientist (m/ž)",
-     "Stage en Psychologie Cognitive à Rennes (Bretagne) (~ Janvier 2027) : Représentations de la charge mentale et modélisation avec l'IA -F/H."
-    ]
-   },
-   {
-    "co": "ALTEN",
-    "postings": 48,
-    "titles": [
-     "AI Development Engineer - Python & LLM (all gender)",
-     "Software Engineer Machine Vision C++ (all gender)",
-     "Data Scientist"
+     "(Junior) Data Engineer - Integration & AI"
     ]
    },
    {
@@ -273,17 +219,26 @@
     ]
    },
    {
-    "co": "Free-Work",
-    "postings": 48,
+    "co": "ALTEN",
+    "postings": 47,
     "titles": [
-     "Data Scientist Cybersécurité / SOC – H/F",
-     "Ingénieur IA agentique (agents, skills, Kilo Code) - Tests de non-régression en banque",
-     "Machine Learning Engineer – H/F"
+     "AI Development Engineer - Python & LLM (all gender)",
+     "Software Engineer Machine Vision C++ (all gender)",
+     "Data Scientist"
+    ]
+   },
+   {
+    "co": "Orange",
+    "postings": 47,
+    "titles": [
+     "Data Scientist (m/ž)",
+     "Data Scientist (m/ž)",
+     "Stage Data Analyst spécialisé outils LLM F/H"
     ]
    },
    {
     "co": "Stellantis",
-    "postings": 47,
+    "postings": 46,
     "titles": [
      "Robotics & AI Software Engineer",
      "STAGE : Data & AI Product Analyst – Pro One Next",
@@ -297,6 +252,15 @@
      "Junior Data Scientist (Remote)",
      "Data Scientist (Remote)",
      "Korean AI Evaluator (Remote)"
+    ]
+   },
+   {
+    "co": "Free-Work",
+    "postings": 43,
+    "titles": [
+     "Ingénieur IA agentique (agents, skills, Kilo Code) - Tests de non-régression en banque",
+     "Machine Learning Engineer – H/F",
+     "AI Engineer - Paris ou Rennes"
     ]
    },
    {
@@ -327,15 +291,6 @@
     ]
    },
    {
-    "co": "NEURA Robotics",
-    "postings": 36,
-    "titles": [
-     "AI Engineer – Human-to-Robot Learning (human)",
-     "Agentic AI Engineer (Mensch)",
-     "Agentic AI Engineer (human)"
-    ]
-   },
-   {
     "co": "Info Support",
     "postings": 36,
     "titles": [
@@ -354,21 +309,30 @@
     ]
    },
    {
-    "co": "Sopra Steria",
+    "co": "NEURA Robotics",
     "postings": 35,
     "titles": [
-     "AI Engineer Stockholm",
+     "AI Engineer – Human-to-Robot Learning (human)",
+     "Agentic AI Engineer (Mensch)",
+     "Agentic AI Engineer (human)"
+    ]
+   },
+   {
+    "co": "Sopra Steria",
+    "postings": 34,
+    "titles": [
      "Ingénieur Développement IA",
-     "AI Engineer"
+     "AI Engineer",
+     "AI Analyst"
     ]
    },
    {
     "co": "CGI",
-    "postings": 33,
+    "postings": 32,
     "titles": [
-     "Business Analyst Data Science (m/w/d)",
-     "Business Analyst Payments & AI (m/w/d)",
-     "AI Developer"
+     "AI Developer",
+     "AI Data Scientist Payments (m/w/d)",
+     "Data & AI – Expert (m/f/d)"
     ]
    },
    {
@@ -378,15 +342,6 @@
      "AI Engineer (AWS) (all genders)",
      "AI Engineer (AWS) (all genders)",
      "AI Engineer (AWS) (all genders)"
-    ]
-   },
-   {
-    "co": "Hays",
-    "postings": 31,
-    "titles": [
-     "Data Scientist | Settore Life Sciences",
-     "AI Automation Engineer (m/f/d)",
-     "Data Scientist (Martech)"
     ]
    },
    {
@@ -417,12 +372,21 @@
     ]
    },
    {
-    "co": "Luxoft",
+    "co": "Hays",
     "postings": 29,
     "titles": [
-     "AI Engineer (LLMs & AI Agents)",
+     "Data Scientist | Settore Life Sciences",
+     "AI Automation Engineer (m/f/d)",
+     "Machine Learning Engineer"
+    ]
+   },
+   {
+    "co": "Luxoft",
+    "postings": 28,
+    "titles": [
      "AI Data Science Engineer | Cyber Security",
-     "Java Developer | AI, GenAI & Cloud Technologies"
+     "Java Developer | AI, GenAI & Cloud Technologies",
+     "Python Engineer | AI & Generative AI"
     ]
    },
    {
@@ -453,12 +417,12 @@
     ]
    },
    {
-    "co": "University of Birmingham",
-    "postings": 27,
+    "co": "Revolut",
+    "postings": 26,
     "titles": [
-     "Research Fellow in Construction Materials - College of Engineering and Physical Sciences - 105397 - Grade 7",
-     "Research Fellow - School of Psychology - 108365 - Grade 7",
-     "Research Fellow in Wildfire Disaster - Geography, Earth and Environmental Sciences - 108339 - Grade 7"
+     "Data Scientist (NLP Deep Learning Engineer)",
+     "Data Scientist (NLP Deep Learning Engineer)",
+     "Graduate Programme 2027: Applied AI Engineer"
     ]
    }
   ]
@@ -484,7 +448,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs failed: HTTP 429",
    "trace": " call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "adi",
@@ -493,7 +457,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs failed: HTTP 429",
    "trace": "st):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs failed: HTTP 429\n",
-   "secs": 57.3
+   "secs": 78.1
   },
   {
    "id": "adyen",
@@ -504,7 +468,7 @@
    "matched": 6,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "new": 0,
    "closed": 0
   },
@@ -527,7 +491,7 @@
    "matched": 1,
    "complete": true,
    "details": 0,
-   "secs": 0.8,
+   "secs": 0.9,
    "new": 0,
    "closed": 0
   },
@@ -538,7 +502,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs failed: HTTP 429",
    "trace": "ack (most recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs failed: HTTP 429\n",
-   "secs": 82.2
+   "secs": 58.5
   },
   {
    "id": "aleph",
@@ -562,33 +526,33 @@
    "matched": 98,
    "complete": false,
    "details": 0,
-   "secs": 13.2,
+   "secs": 13.4,
    "new": 0,
-   "closed": 1
+   "closed": 6
   },
   {
    "id": "amd",
    "co": "AMD (Silo AI)",
    "type": "jibe",
    "ok": true,
-   "raw": 791,
+   "raw": 790,
    "matched": 20,
    "complete": false,
    "details": 0,
-   "secs": 21.6,
+   "secs": 21.5,
    "new": 0,
-   "closed": 0
+   "closed": 1
   },
   {
    "id": "anthropic",
    "co": "Anthropic",
    "type": "greenhouse",
    "ok": true,
-   "raw": 667,
+   "raw": 666,
    "matched": 31,
    "complete": true,
    "details": 0,
-   "secs": 0.6,
+   "secs": 0.5,
    "new": 0,
    "closed": 0
   },
@@ -601,7 +565,7 @@
    "matched": 10,
    "complete": true,
    "details": 0,
-   "secs": 0.7,
+   "secs": 0.4,
    "new": 0,
    "closed": 0
   },
@@ -610,13 +574,13 @@
    "co": "Apple",
    "type": "apple",
    "ok": true,
-   "raw": 411,
-   "matched": 187,
+   "raw": 409,
+   "matched": 186,
    "complete": true,
    "details": 0,
-   "secs": 68.7,
+   "secs": 67.8,
    "new": 0,
-   "closed": 0
+   "closed": 1
   },
   {
    "id": "apple-residency",
@@ -627,7 +591,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 5.7,
+   "secs": 5.8,
    "new": 0,
    "closed": 0
   },
@@ -636,12 +600,12 @@
    "co": "Arm",
    "type": "radancy",
    "ok": true,
-   "raw": 303,
-   "matched": 27,
+   "raw": 304,
+   "matched": 28,
    "complete": false,
-   "details": 0,
-   "secs": 12.0,
-   "new": 0,
+   "details": 1,
+   "secs": 10.2,
+   "new": 1,
    "closed": 1
   },
   {
@@ -651,7 +615,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://asml.wd3.myworkdayjobs.com/wday/cxs/asml/ASMLEXT1/jobs failed: HTTP 429",
    "trace": "ost recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://asml.wd3.myworkdayjobs.com/wday/cxs/asml/ASMLEXT1/jobs failed: HTTP 429\n",
-   "secs": 83.5
+   "secs": 81.8
   },
   {
    "id": "axelera",
@@ -707,15 +671,14 @@
    "co": "BMW Group",
    "type": "sf_rss",
    "ok": true,
-   "raw": 82,
+   "raw": 80,
    "matched": 31,
    "complete": false,
    "details": 0,
-   "secs": 11.3,
+   "secs": 11.1,
    "phd": 3,
-   "new": 5,
-   "closed": 5,
-   "coverage_gaps": 1
+   "new": 3,
+   "closed": 4
   },
   {
    "id": "booking",
@@ -726,7 +689,7 @@
    "matched": 19,
    "complete": false,
    "details": 0,
-   "secs": 9.8,
+   "secs": 9.3,
    "new": 0,
    "closed": 1
   },
@@ -735,15 +698,14 @@
    "co": "Bosch",
    "type": "smartrecruiters",
    "ok": true,
-   "raw": 2419,
+   "raw": 2418,
    "matched": 269,
    "complete": false,
    "details": 0,
-   "secs": 29.8,
+   "secs": 29.5,
    "phd": 21,
    "new": 0,
-   "closed": 7,
-   "coverage_gaps": 1
+   "closed": 6
   },
   {
    "id": "cadence",
@@ -752,7 +714,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs failed: HTTP 429",
    "trace": "l last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs failed: HTTP 429\n",
-   "secs": 57.2
+   "secs": 57.5
   },
   {
    "id": "centai",
@@ -761,7 +723,7 @@
    "ok": false,
    "error": "RuntimeError: GET https://centai.eu/careers failed: HTTP 522",
    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2214, in watch_list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://centai.eu/careers failed: HTTP 522\n",
-   "secs": 115.8
+   "secs": 116.3
   },
   {
    "id": "cern",
@@ -771,10 +733,10 @@
    "raw": 64,
    "matched": 38,
    "complete": true,
-   "details": 1,
-   "secs": 1.3,
-   "new": 1,
-   "closed": 1
+   "details": 0,
+   "secs": 0.7,
+   "new": 0,
+   "closed": 0
   },
   {
    "id": "cohere",
@@ -785,7 +747,7 @@
    "matched": 19,
    "complete": true,
    "details": 0,
-   "secs": 0.4,
+   "secs": 0.5,
    "new": 0,
    "closed": 0
   },
@@ -797,18 +759,18 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 1.0
   },
   {
    "id": "continental",
    "co": "Continental",
    "type": "smartrecruiters",
    "ok": true,
-   "raw": 521,
+   "raw": 520,
    "matched": 127,
    "complete": true,
    "details": 0,
-   "secs": 3.9,
+   "secs": 4.0,
    "new": 0,
    "closed": 0
   },
@@ -821,7 +783,7 @@
    "matched": 1,
    "complete": true,
    "details": 0,
-   "secs": 0.4,
+   "secs": 0.5,
    "new": 0,
    "closed": 0
   },
@@ -832,7 +794,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://criteo.wd3.myworkdayjobs.com/wday/cxs/criteo/Criteo_Career_Site/jobs failed: HTTP 429",
    "trace": "l last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://criteo.wd3.myworkdayjobs.com/wday/cxs/criteo/Criteo_Career_Site/jobs failed: HTTP 429\n",
-   "secs": 58.8
+   "secs": 59.5
   },
   {
    "id": "csem",
@@ -843,7 +805,7 @@
    "matched": 16,
    "complete": true,
    "details": 0,
-   "secs": 1.7,
+   "secs": 2.2,
    "new": 0,
    "closed": 0
   },
@@ -856,7 +818,7 @@
    "matched": 5,
    "complete": true,
    "details": 0,
-   "secs": 0.4,
+   "secs": 0.5,
    "new": 0,
    "closed": 0
   },
@@ -878,11 +840,11 @@
    "co": "DeepL",
    "type": "ashby",
    "ok": true,
-   "raw": 9,
+   "raw": 8,
    "matched": 1,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.4,
    "new": 0,
    "closed": 0
   },
@@ -895,7 +857,7 @@
    "matched": 19,
    "complete": true,
    "details": 0,
-   "secs": 4.5,
+   "secs": 4.7,
    "new": 0,
    "closed": 0
   },
@@ -906,7 +868,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs failed: HTTP 429",
    "trace": "nt call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs failed: HTTP 429\n",
-   "secs": 57.3
+   "secs": 57.6
   },
   {
    "id": "disney-research",
@@ -928,9 +890,9 @@
    "matched": 7,
    "complete": false,
    "details": 0,
-   "secs": 14.7,
+   "secs": 14.8,
    "new": 0,
-   "closed": 1
+   "closed": 0
   },
   {
    "id": "doctolib",
@@ -950,7 +912,7 @@
    "matched": 3,
    "complete": true,
    "details": 11,
-   "secs": 9.5,
+   "secs": 9.2,
    "new": 0,
    "closed": 0
   },
@@ -963,7 +925,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 1.9,
+   "secs": 1.6,
    "new": 0,
    "closed": 0
   },
@@ -987,7 +949,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs failed: HTTP 429",
    "trace": "(most recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://embl.wd103.myworkdayjobs.com/wday/cxs/embl/EMBL/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "empatica",
@@ -998,7 +960,7 @@
    "matched": 1,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.4,
    "new": 0,
    "closed": 0
   },
@@ -1007,37 +969,37 @@
    "co": "Enel",
    "type": "avature",
    "ok": true,
-   "raw": 150,
-   "matched": 38,
+   "raw": 147,
+   "matched": 35,
    "complete": true,
    "details": 0,
-   "secs": 50.2,
+   "secs": 48.6,
    "new": 0,
-   "closed": 4
+   "closed": 3
   },
   {
    "id": "epfl",
    "co": "EPFL",
    "type": "sf_rss",
    "ok": true,
-   "raw": 42,
+   "raw": 41,
    "matched": 19,
    "complete": false,
    "details": 0,
-   "secs": 8.4,
+   "secs": 8.5,
    "new": 1,
-   "closed": 2
+   "closed": 1
   },
   {
    "id": "ericsson",
    "co": "Ericsson",
    "type": "eightfold",
    "ok": true,
-   "raw": 177,
-   "matched": 30,
+   "raw": 181,
+   "matched": 28,
    "complete": false,
    "details": 1,
-   "secs": 27.6,
+   "secs": 27.1,
    "new": 0,
    "closed": 2
   },
@@ -1050,7 +1012,7 @@
    "matched": 13,
    "complete": false,
    "details": 0,
-   "secs": 9.8,
+   "secs": 9.9,
    "new": 0,
    "closed": 0
   },
@@ -1062,21 +1024,20 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 1.5
   },
   {
    "id": "essilorluxottica",
    "co": "EssilorLuxottica",
    "type": "sf_rss",
    "ok": true,
-   "raw": 61,
-   "matched": 9,
+   "raw": 60,
+   "matched": 10,
    "complete": false,
    "details": 0,
-   "secs": 11.4,
-   "new": 0,
-   "closed": 1,
-   "coverage_gaps": 1
+   "secs": 11.6,
+   "new": 1,
+   "closed": 0
   },
   {
    "id": "ethz",
@@ -1087,7 +1048,7 @@
    "matched": 46,
    "complete": true,
    "details": 0,
-   "secs": 1.0,
+   "secs": 1.1,
    "new": 0,
    "closed": 0
   },
@@ -1100,7 +1061,7 @@
    "matched": 9,
    "complete": true,
    "details": 0,
-   "secs": 2.0,
+   "secs": 1.7,
    "new": 0,
    "closed": 0
   },
@@ -1126,7 +1087,7 @@
    "matched": 3,
    "complete": false,
    "details": 0,
-   "secs": 9.8,
+   "secs": 9.0,
    "new": 0,
    "closed": 0
   },
@@ -1150,7 +1111,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs failed: HTTP 429",
    "trace": ":\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs failed: HTTP 429\n",
-   "secs": 57.3
+   "secs": 62.5
   },
   {
    "id": "gehc",
@@ -1159,7 +1120,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs failed: HTTP 429",
    "trace": "t call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs failed: HTTP 429\n",
-   "secs": 57.2
+   "secs": 82.5
   },
   {
    "id": "google-eu",
@@ -1170,7 +1131,7 @@
    "matched": 123,
    "complete": true,
    "details": 0,
-   "secs": 12.9,
+   "secs": 13.0,
    "new": 0,
    "closed": 0
   },
@@ -1220,7 +1181,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealthineers/SHSJB/jobs failed: HTTP 429",
    "trace": "t):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealthineers/SHSJB/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 66.3
   },
   {
    "id": "helsing",
@@ -1240,12 +1201,12 @@
    "co": "Hacker News: Who is hiring",
    "type": "hn",
    "ok": true,
-   "raw": 159,
-   "matched": 61,
+   "raw": 162,
+   "matched": 62,
    "complete": true,
    "details": 0,
-   "secs": 1.8,
-   "new": 0,
+   "secs": 1.4,
+   "new": 1,
    "closed": 0
   },
   {
@@ -1255,7 +1216,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs failed: HTTP 429",
    "trace": "cent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs failed: HTTP 429\n",
-   "secs": 59.5
+   "secs": 57.5
   },
   {
    "id": "huawei-de",
@@ -1266,7 +1227,7 @@
    "matched": 31,
    "complete": true,
    "details": 0,
-   "secs": 1.1,
+   "secs": 1.2,
    "phd": 5,
    "new": 0,
    "closed": 0
@@ -1280,7 +1241,7 @@
    "matched": 7,
    "complete": true,
    "details": 0,
-   "secs": 0.9,
+   "secs": 1.1,
    "new": 0,
    "closed": 0
   },
@@ -1293,7 +1254,7 @@
    "matched": 12,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "new": 0,
    "closed": 0
   },
@@ -1306,7 +1267,7 @@
    "matched": 1,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.6,
    "new": 0,
    "closed": 0
   },
@@ -1319,9 +1280,9 @@
    "matched": 129,
    "complete": true,
    "details": 0,
-   "secs": 3.2,
+   "secs": 2.9,
    "new": 0,
-   "closed": 1
+   "closed": 0
   },
   {
    "id": "ibm-zrl",
@@ -1332,7 +1293,7 @@
    "matched": 7,
    "complete": true,
    "details": 0,
-   "secs": 1.4,
+   "secs": 1.2,
    "phd": 1,
    "new": 0,
    "closed": 0
@@ -1346,7 +1307,7 @@
    "matched": 9,
    "complete": true,
    "details": 0,
-   "secs": 8.2,
+   "secs": 8.0,
    "new": 0,
    "closed": 0
   },
@@ -1358,23 +1319,22 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.9
   },
   {
    "id": "indeed",
    "co": "Indeed",
    "type": "jobspy",
    "ok": true,
-   "raw": 428,
-   "matched": 175,
+   "raw": 100,
+   "matched": 43,
    "complete": false,
    "details": 0,
-   "secs": 62.3,
-   "phd": 11,
+   "secs": 50.3,
    "searches": "342/342",
    "retries_429": 0,
-   "search_min": 1.0,
-   "new": 130,
+   "search_min": 0.8,
+   "new": 27,
    "closed": 0
   },
   {
@@ -1398,7 +1358,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 1.4
   },
   {
    "id": "instadeep",
@@ -1409,7 +1369,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 0.6,
+   "secs": 2.2,
    "new": 0,
    "closed": 0
   },
@@ -1419,12 +1379,12 @@
    "type": "sf_rss",
    "ok": true,
    "raw": 42,
-   "matched": 24,
+   "matched": 21,
    "complete": false,
    "details": 0,
-   "secs": 10.1,
-   "new": 2,
-   "closed": 4
+   "secs": 10.5,
+   "new": 3,
+   "closed": 7
   },
   {
    "id": "isomorphic",
@@ -1446,7 +1406,7 @@
    "ok": false,
    "error": "Gone: 404 https://joinup.ch/browse/jobs",
    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 1509, in joinup_list\n    html = http(\"GET\", \"https://joinup.ch/browse/jobs\", expect=\"text\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 618, in http\n    raise Gone(f\"{r.status_code} {url}\")\nGone: 404 https://joinup.ch/browse/jobs\n",
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "id": "jua",
@@ -1468,7 +1428,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://juliusbaer.wd3.myworkdayjobs.com/wday/cxs/juliusbaer/External/jobs failed: HTTP 429",
    "trace": "all last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://juliusbaer.wd3.myworkdayjobs.com/wday/cxs/juliusbaer/External/jobs failed: HTTP 429\n",
-   "secs": 58.8
+   "secs": 66.2
   },
   {
    "id": "kaiko",
@@ -1479,7 +1439,7 @@
    "matched": 2,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.7,
    "new": 0,
    "closed": 0
   },
@@ -1488,13 +1448,13 @@
    "co": "KUKA",
    "type": "sf_rss",
    "ok": true,
-   "raw": 25,
+   "raw": 24,
    "matched": 8,
    "complete": false,
    "details": 0,
-   "secs": 9.4,
-   "new": 1,
-   "closed": 1
+   "secs": 9.6,
+   "new": 4,
+   "closed": 4
   },
   {
    "id": "kyutai",
@@ -1504,7 +1464,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "id": "lakera",
@@ -1535,24 +1495,24 @@
    "ok": false,
    "error": "RuntimeError: POST https://leonardocompany.wd3.myworkdayjobs.com/wday/cxs/leonardocompany/LeonardoCareerSite/jobs failed: HTTP 429",
    "trace": "home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://leonardocompany.wd3.myworkdayjobs.com/wday/cxs/leonardocompany/LeonardoCareerSite/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "linkedin",
    "co": "LinkedIn",
    "type": "jobspy",
    "ok": true,
-   "raw": 600,
-   "matched": 388,
+   "raw": 959,
+   "matched": 551,
    "complete": false,
-   "details": 159,
-   "secs": 2741.9,
-   "phd": 13,
-   "searches": "1/10",
-   "retries_429": 41,
-   "search_min": 22.9,
-   "note": "linkedin kept refusing (429): stopped after 1 of 10 searches",
-   "new": 93,
+   "details": 227,
+   "secs": 8428.3,
+   "phd": 27,
+   "searches": "3/10",
+   "retries_429": 128,
+   "search_min": 64.7,
+   "note": "linkedin kept refusing (429): stopped after 3 of 10 searches",
+   "new": 140,
    "closed": 0
   },
   {
@@ -1563,7 +1523,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.7
+   "secs": 1.6
   },
   {
    "id": "logitech",
@@ -1572,7 +1532,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs failed: HTTP 429",
    "trace": "nt call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs failed: HTTP 429\n",
-   "secs": 57.2
+   "secs": 62.7
   },
   {
    "id": "mckinsey",
@@ -1583,10 +1543,9 @@
    "matched": 34,
    "complete": false,
    "details": 0,
-   "secs": 4.9,
+   "secs": 4.6,
    "new": 0,
-   "closed": 1,
-   "coverage_gaps": 1
+   "closed": 0
   },
   {
    "id": "medtronic",
@@ -1595,34 +1554,34 @@
    "ok": false,
    "error": "RuntimeError: POST https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs failed: HTTP 429",
    "trace": "st):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs failed: HTTP 429\n",
-   "secs": 57.3
+   "secs": 80.2
   },
   {
    "id": "mercedes",
    "co": "Mercedes-Benz",
    "type": "sitemap",
    "ok": true,
-   "raw": 867,
-   "matched": 140,
+   "raw": 861,
+   "matched": 138,
    "complete": true,
    "details": 150,
-   "secs": 169.3,
+   "secs": 153.5,
    "phd": 3,
    "new": 0,
-   "closed": 4
+   "closed": 2
   },
   {
    "id": "meta",
    "co": "Meta",
    "type": "meta",
    "ok": true,
-   "raw": 1431,
-   "matched": 61,
+   "raw": 1427,
+   "matched": 60,
    "complete": true,
-   "details": 1,
-   "secs": 4.4,
+   "details": 0,
+   "secs": 2.7,
    "phd": 1,
-   "new": 1,
+   "new": 0,
    "closed": 1
   },
   {
@@ -1630,13 +1589,13 @@
    "co": "Microsoft",
    "type": "eightfold",
    "ok": true,
-   "raw": 222,
-   "matched": 91,
+   "raw": 223,
+   "matched": 90,
    "complete": true,
    "details": 0,
-   "secs": 35.1,
+   "secs": 33.9,
    "new": 0,
-   "closed": 3
+   "closed": 1
   },
   {
    "id": "mimic",
@@ -1647,7 +1606,7 @@
    "matched": 10,
    "complete": true,
    "details": 0,
-   "secs": 0.7,
+   "secs": 0.8,
    "new": 0,
    "closed": 0
   },
@@ -1656,11 +1615,11 @@
    "co": "Mistral AI",
    "type": "ashby",
    "ok": true,
-   "raw": 288,
+   "raw": 287,
    "matched": 98,
    "complete": true,
    "details": 0,
-   "secs": 0.6,
+   "secs": 0.7,
    "new": 0,
    "closed": 0
   },
@@ -1669,11 +1628,11 @@
    "co": "Netflix",
    "type": "eightfold",
    "ok": true,
-   "raw": 138,
+   "raw": 139,
    "matched": 9,
    "complete": false,
    "details": 0,
-   "secs": 22.0,
+   "secs": 25.9,
    "new": 0,
    "closed": 0
   },
@@ -1686,7 +1645,7 @@
    "matched": 16,
    "complete": false,
    "details": 0,
-   "secs": 24.1,
+   "secs": 24.9,
    "new": 0,
    "closed": 0
   },
@@ -1697,7 +1656,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed: HTTP 429",
    "trace": "last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed: HTTP 429\n",
-   "secs": 58.8
+   "secs": 58.6
   },
   {
    "id": "nvidia",
@@ -1706,7 +1665,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: HTTP 429",
    "trace": "):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: HTTP 429\n",
-   "secs": 57.2
+   "secs": 181.2
   },
   {
    "id": "nxp",
@@ -1715,7 +1674,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs failed: HTTP 429",
    "trace": " (most recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "openai",
@@ -1726,7 +1685,7 @@
    "matched": 51,
    "complete": true,
    "details": 0,
-   "secs": 0.8,
+   "secs": 0.9,
    "new": 0,
    "closed": 0
   },
@@ -1776,7 +1735,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs failed: HTTP 429",
    "trace": "l last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs failed: HTTP 429\n",
-   "secs": 58.8
+   "secs": 58.6
   },
   {
    "id": "photoroom",
@@ -1827,7 +1786,7 @@
    "complete": false,
    "details": 0,
    "secs": 10.2,
-   "new": 1,
+   "new": 0,
    "closed": 2
   },
   {
@@ -1891,7 +1850,7 @@
    "matched": 4,
    "complete": true,
    "details": 0,
-   "secs": 0.9,
+   "secs": 1.0,
    "new": 0,
    "closed": 0
   },
@@ -1904,7 +1863,7 @@
    "matched": 4,
    "complete": true,
    "details": 0,
-   "secs": 0.5,
+   "secs": 0.4,
    "new": 0,
    "closed": 0
   },
@@ -1913,13 +1872,13 @@
    "co": "Qualcomm",
    "type": "eightfold",
    "ok": true,
-   "raw": 225,
+   "raw": 238,
    "matched": 9,
    "complete": false,
    "details": 0,
-   "secs": 23.9,
+   "secs": 27.8,
    "new": 0,
-   "closed": 1
+   "closed": 0
   },
   {
    "id": "rivr",
@@ -1930,7 +1889,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 3.4,
+   "secs": 0.6,
    "new": 0,
    "closed": 0
   },
@@ -1941,7 +1900,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed: HTTP 429",
    "trace": " recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed: HTTP 429\n",
-   "secs": 58.9
+   "secs": 58.6
   },
   {
    "id": "samsung",
@@ -1950,20 +1909,20 @@
    "ok": false,
    "error": "RuntimeError: POST https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs failed: HTTP 429",
    "trace": "ecent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "sanofi",
    "co": "Sanofi",
    "type": "radancy",
    "ok": true,
-   "raw": 279,
+   "raw": 278,
    "matched": 32,
    "complete": false,
    "details": 3,
-   "secs": 8.0,
+   "secs": 8.3,
    "new": 0,
-   "closed": 0
+   "closed": 2
   },
   {
    "id": "scandit",
@@ -1993,13 +1952,13 @@
    "co": "Siemens",
    "type": "avature",
    "ok": true,
-   "raw": 506,
-   "matched": 85,
+   "raw": 515,
+   "matched": 86,
    "complete": false,
-   "details": 70,
-   "secs": 398.8,
+   "details": 63,
+   "secs": 381.3,
    "phd": 2,
-   "new": 4,
+   "new": 1,
    "closed": 4,
    "coverage_gaps": 1
   },
@@ -2010,18 +1969,18 @@
    "ok": false,
    "error": "RuntimeError: POST https://silabs.wd1.myworkdayjobs.com/wday/cxs/silabs/SiliconlabsCareers/jobs failed: HTTP 429",
    "trace": "l last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://silabs.wd1.myworkdayjobs.com/wday/cxs/silabs/SiliconlabsCareers/jobs failed: HTTP 429\n",
-   "secs": 58.2
+   "secs": 57.5
   },
   {
    "id": "sonar",
    "co": "Sonar",
    "type": "lever",
    "ok": true,
-   "raw": 115,
+   "raw": 114,
    "matched": 11,
    "complete": true,
    "details": 0,
-   "secs": 4.6,
+   "secs": 13.4,
    "new": 0,
    "closed": 0
   },
@@ -2030,13 +1989,13 @@
    "co": "Sonova",
    "type": "sf_rss",
    "ok": true,
-   "raw": 39,
-   "matched": 21,
+   "raw": 40,
+   "matched": 23,
    "complete": false,
    "details": 0,
-   "secs": 10.5,
-   "new": 10,
-   "closed": 1
+   "secs": 10.2,
+   "new": 6,
+   "closed": 8
   },
   {
    "id": "sony",
@@ -2045,7 +2004,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs failed: HTTP 429",
    "trace": ":\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs failed: HTTP 429\n",
-   "secs": 57.2
+   "secs": 68.3
   },
   {
    "id": "spotify",
@@ -2056,7 +2015,7 @@
    "matched": 14,
    "complete": true,
    "details": 0,
-   "secs": 1.2,
+   "secs": 0.9,
    "new": 0,
    "closed": 0
   },
@@ -2069,10 +2028,10 @@
    "matched": 52,
    "complete": false,
    "details": 0,
-   "secs": 37.5,
+   "secs": 22.2,
    "phd": 1,
    "new": 0,
-   "closed": 4
+   "closed": 0
   },
   {
    "id": "stability",
@@ -2083,7 +2042,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 0.4,
+   "secs": 0.6,
    "new": 0,
    "closed": 0
   },
@@ -2094,7 +2053,7 @@
    "ok": false,
    "error": "RuntimeError: HTTP 403 for https://startupmap.one/api/startups",
    "trace": "/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 1561, in startupmap_list\n    names = {s.get(\"startup_id\"): s.get(\"name\") for s in http(\"GET\", \"https://startupmap.one/api/startups\")}\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 624, in http\n    raise RuntimeError(f\"HTTP {r.status_code} for {url}\")\nRuntimeError: HTTP 403 for https://startupmap.one/api/startups\n",
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "stripe",
@@ -2105,7 +2064,7 @@
    "matched": 49,
    "complete": true,
    "details": 21,
-   "secs": 9.7,
+   "secs": 9.8,
    "new": 0,
    "closed": 0
   },
@@ -2116,18 +2075,18 @@
    "ok": false,
    "error": "RuntimeError: POST https://swisscom.wd103.myworkdayjobs.com/wday/cxs/swisscom/SwisscomExternalCareers/jobs failed: HTTP 429",
    "trace": "File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://swisscom.wd103.myworkdayjobs.com/wday/cxs/swisscom/SwisscomExternalCareers/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "swissre",
    "co": "Swiss Re",
    "type": "links",
    "ok": true,
-   "raw": 236,
+   "raw": 235,
    "matched": 52,
    "complete": true,
-   "details": 38,
-   "secs": 27.9,
+   "details": 37,
+   "secs": 24.8,
    "new": 0,
    "closed": 0
   },
@@ -2140,7 +2099,7 @@
    "matched": 15,
    "complete": false,
    "details": 0,
-   "secs": 14.1,
+   "secs": 12.9,
    "new": 0,
    "closed": 1
   },
@@ -2162,13 +2121,13 @@
    "co": "Telefónica",
    "type": "sf_rss",
    "ok": true,
-   "raw": 48,
-   "matched": 36,
+   "raw": 44,
+   "matched": 38,
    "complete": false,
    "details": 0,
-   "secs": 12.2,
-   "new": 7,
-   "closed": 6
+   "secs": 11.8,
+   "new": 15,
+   "closed": 11
   },
   {
    "id": "tether",
@@ -2179,7 +2138,7 @@
    "matched": 60,
    "complete": true,
    "details": 0,
-   "secs": 1.7,
+   "secs": 1.6,
    "new": 0,
    "closed": 0
   },
@@ -2190,21 +2149,21 @@
    "ok": false,
    "error": "RuntimeError: POST https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs failed: HTTP 429",
    "trace": " recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "thehub",
    "co": "The Hub",
    "type": "thehub",
    "ok": true,
-   "raw": 377,
-   "matched": 115,
+   "raw": 375,
+   "matched": 112,
    "complete": true,
-   "details": 7,
-   "secs": 30.9,
+   "details": 0,
+   "secs": 26.1,
    "phd": 1,
-   "new": 7,
-   "closed": 1
+   "new": 0,
+   "closed": 3
   },
   {
    "id": "tomtom",
@@ -2215,7 +2174,7 @@
    "matched": 2,
    "complete": true,
    "details": 0,
-   "secs": 1.1,
+   "secs": 1.8,
    "new": 0,
    "closed": 0
   },
@@ -2224,11 +2183,11 @@
    "co": "UniCredit",
    "type": "avature",
    "ok": true,
-   "raw": 512,
-   "matched": 248,
+   "raw": 510,
+   "matched": 246,
    "complete": true,
    "details": 4,
-   "secs": 134.2,
+   "secs": 131.0,
    "new": 0,
    "closed": 2
   },
@@ -2239,7 +2198,7 @@
    "ok": false,
    "error": "RuntimeError: POST https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs failed: HTTP 429",
    "trace": "recent call last):\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 790, in workday_list\n    data = http(\"POST\", base, json_body=body, headers=hdr)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 634, in http\n    raise RuntimeError(f\"{method} {url} failed: {last}\")\nRuntimeError: POST https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs failed: HTTP 429\n",
-   "secs": 58.7
+   "secs": 58.6
   },
   {
    "id": "wayve",
@@ -2272,25 +2231,25 @@
    "co": "Welcome to the Jungle",
    "type": "wttj",
    "ok": true,
-   "raw": 1978,
-   "matched": 462,
+   "raw": 1961,
+   "matched": 439,
    "complete": false,
    "details": 150,
-   "secs": 68.3,
+   "secs": 71.3,
    "phd": 1,
-   "new": 28,
-   "closed": 64
+   "new": 20,
+   "closed": 44
   },
   {
    "id": "zalando",
    "co": "Zalando",
    "type": "links",
    "ok": true,
-   "raw": 174,
-   "matched": 69,
+   "raw": 173,
+   "matched": 68,
    "complete": true,
    "details": 0,
-   "secs": 10.1,
+   "secs": 10.7,
    "new": 0,
    "closed": 1
   },
@@ -2299,12 +2258,12 @@
    "co": "Zurich Insurance",
    "type": "sf_rss",
    "ok": true,
-   "raw": 86,
-   "matched": 19,
+   "raw": 88,
+   "matched": 24,
    "complete": false,
    "details": 0,
-   "secs": 9.7,
-   "new": 3,
+   "secs": 8.6,
+   "new": 9,
    "closed": 4
   }
  ]
