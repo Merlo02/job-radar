@@ -182,7 +182,10 @@ mornings if the script says so. If nothing is new, say so in one line.
 1. The state of the map: in the Drive folder, the file with title containing 'phd-state' that sorts
    last; read_file_content it into state.json as it comes. If there is none, end the run with one line:
    "Mappa PhD: stato del giro non trovato su Drive, giro saltato." db_list "events" and "discarded" to
-   know the next free ids.
+   know the next free ids, and also read the "phd-ops" files on Drive created after the newest phdRuns
+   document in the database: the page applies them only when Gabriele opens it, so their events/eN and
+   discarded/dN ids are taken too (7/12: two runs both wrote e57, e58 and d35, and the later one
+   overwrote the earlier). Use numbers above every id seen in either place.
 2. `python3 radar.py phd` prints the numbered positions the PhD scanner saw after the last run (entity
    · title · place · kind and job board · deadline · salary · MSCA note | start of the description,
    url, key) and the closure queries; when they are many it writes them to page files (phd-1.txt…) and
