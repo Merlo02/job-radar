@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:24:55Z",
+ "generated": "2026-12-08T04:42:36Z",
  "count": 10,
  "items": [
   {
@@ -187,14 +187,6 @@
    "reachable": true,
    "dates_found": [
     {
-     "date": "2026-11-03",
-     "context": "list:in & (Co-)Projektleiter:in AI Agents und Automation Service digitale Prüfungen (m/w/d) 100%, Zürich, befristet 03.11.2026 | Educational IT-Services Mitarbeiter"
-    },
-    {
-     "date": "2026-11-04",
-     "context": "(D-MAVT) Wissenschaftliche Assistenz Lehre – Entwurf und Digitales Entwerfen (m/w/d) 40%-100%, Zürich, befristet 04.11.2026 | Gramazio Kohler Research Post-docto"
-    },
-    {
      "date": "2026-11-09",
      "context": "bäudebereich Chemie (HC) Fachspezialist:in Aus- und Weiterbildung Datennetze (m/w/d) 40%-60%, Zürich, unbefristet 09.11.2026 | Informatikdienste - Datennetze Labo"
     },
@@ -217,6 +209,14 @@
     {
      "date": "2026-11-19",
      "context": "d Ion Quantum Information Group (D-PHYS) Mitarbeiter:in im Info + Service Center (m/w/d) 80%, Zürich, unbefristet 19.11.2026 | Facility Services - Fachbereich IH"
+    },
+    {
+     "date": "2026-11-20",
+     "context": "ching and Learning (UTL) / Student Project House (SPH) Mitarbeiter:in Poststelle (m/w/d) 40%, Zürich, unbefristet 20.11.2026 | Abteilung Campus Services, Sektion Mo"
+    },
+    {
+     "date": "2026-11-23",
+     "context": "m Projektteam BSc Humanmedizin mit Schwerpunkt Skills-Training und -Assessment (m/w/d) 70%-90%, Zürich, unbefristet 23.11.2026 | Departement Gesundheitswissenschaften"
     }
    ]
   }
