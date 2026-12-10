@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-09T04:35:32Z",
- "duration_s": 167,
+ "run_at": "2026-12-10T06:14:55Z",
+ "duration_s": 220,
  "sources": 55,
  "failed": [
   "abg",
   "dn-lowdataml",
-  "dn-realise"
+  "dn-orfeus"
  ],
  "blocked": [],
- "new": 21,
- "open": 813,
- "recent": 153,
+ "new": 19,
+ "open": 804,
+ "recent": 127,
  "candidates": null,
  "warnings": [],
  "coverage": {
@@ -28,7 +28,7 @@
    "ok": false,
    "error": "Gone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche",
    "trace": "ner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2142, in abg_list\n    html = http(\"POST\", \"https://www.abg.asso.fr/fr/candidatOffres/recherche\", expect=\"text\", headers=hdr,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 618, in http\n    raise Gone(f\"{r.status_code} {url}\")\nGone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche\n",
-   "secs": 2.5
+   "secs": 3.3
   },
   {
    "id": "at-nl",
@@ -36,23 +36,23 @@
    "type": "academictransfer",
    "ok": true,
    "raw": 52,
-   "matched": 39,
+   "matched": 38,
    "complete": false,
    "details": 0,
-   "secs": 166.8,
-   "new": 3,
-   "closed": 0
+   "secs": 219.4,
+   "new": 6,
+   "closed": 3
   },
   {
    "id": "boards-phd",
    "co": "Dottorati da LinkedIn, Indeed e altri portali",
    "type": "board_phd",
    "ok": true,
-   "raw": 788,
-   "matched": 502,
+   "raw": 784,
+   "matched": 499,
    "complete": true,
    "details": 0,
-   "secs": 0.3,
+   "secs": 0.2,
    "new": 11,
    "closed": 0
   },
@@ -64,7 +64,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 1.0
   },
   {
    "id": "dn-aegis",
@@ -84,7 +84,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.7
+   "secs": 1.9
   },
   {
    "id": "dn-bridge-ai",
@@ -104,7 +104,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.4
   },
   {
    "id": "dn-cafe-bio",
@@ -124,7 +124,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "id": "dn-cavecore",
@@ -134,7 +134,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "id": "dn-cdtnet",
@@ -144,7 +144,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 0.6
   },
   {
    "id": "dn-combine",
@@ -154,7 +154,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 9.3
+   "secs": 4.9
   },
   {
    "id": "dn-diamond",
@@ -164,7 +164,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "id": "dn-elegance",
@@ -174,7 +174,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.1
+   "secs": 1.6
   },
   {
    "id": "dn-elevate",
@@ -184,7 +184,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.0
+   "secs": 2.5
   },
   {
    "id": "dn-emanaire",
@@ -194,7 +194,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "dn-endure",
@@ -204,7 +204,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 1.6
   },
   {
    "id": "dn-evomg-dn",
@@ -214,7 +214,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 5.1
+   "secs": 5.3
   },
   {
    "id": "dn-fados",
@@ -224,7 +224,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.7
+   "secs": 1.9
   },
   {
    "id": "dn-framebio",
@@ -234,7 +234,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.2
+   "secs": 1.3
   },
   {
    "id": "dn-genaide",
@@ -244,7 +244,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.8
+   "secs": 1.0
   },
   {
    "id": "dn-genome",
@@ -254,7 +254,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "id": "dn-heal-4ward",
@@ -264,7 +264,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 1.9
   },
   {
    "id": "dn-her-care",
@@ -274,7 +274,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 1.4
   },
   {
    "id": "dn-intros",
@@ -284,7 +284,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 2.5
   },
   {
    "id": "dn-istride",
@@ -294,7 +294,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.7
+   "secs": 5.3
   },
   {
    "id": "dn-justhealth",
@@ -304,7 +304,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.9
   },
   {
    "id": "dn-lowdataml",
@@ -313,7 +313,7 @@
    "ok": false,
    "error": "RuntimeError: GET https://lowdataml-dn.com/open-positions failed: ConnectionError: HTTPSConnectionPool(host='lowdataml-dn.com', port=443): Max retries exceeded with url: /open-positions (Caused by NewConnectionError(\"HTTPSConnection(host='lowdataml-dn.com', port=443): Failed to establish a new connection: [Errno ",
    "trace": "list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://lowdataml-dn.com/open-positions failed: ConnectionError: HTTPSConnectionPool(host='lowdataml-dn.com', port=443): Max retries exceeded with url: /open-positions (Caused by NewConnectionError(\"HTTPSConnection(host='lowdataml-dn.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))\n",
-   "secs": 14.7
+   "secs": 15.0
   },
   {
    "id": "dn-mediculous-remedy",
@@ -323,7 +323,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "id": "dn-met2adapt",
@@ -333,7 +333,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "id": "dn-mindnet",
@@ -343,8 +343,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9,
-   "new": 1
+   "secs": 2.5
   },
   {
    "id": "dn-miningbrines",
@@ -354,7 +353,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.4
+   "secs": 2.5
   },
   {
    "id": "dn-mlcare",
@@ -364,17 +363,16 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.7
+   "secs": 2.8
   },
   {
    "id": "dn-orfeus",
    "co": "ORFeus (MSCA Doctoral Network)",
    "type": "watch",
-   "ok": true,
-   "raw": 1,
-   "matched": 0,
-   "complete": true,
-   "secs": 1.3
+   "ok": false,
+   "error": "RuntimeError: GET https://www.orfeus-dn.eu/apply/ failed: ConnectionError: HTTPSConnectionPool(host='www.orfeus-dn.eu', port=443): Max retries exceeded with url: /apply/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.orfeus-dn.eu', port=443): Failed to establish a new connection: [Errno 101] Network is ",
+   "trace": "4, in watch_list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://www.orfeus-dn.eu/apply/ failed: ConnectionError: HTTPSConnectionPool(host='www.orfeus-dn.eu', port=443): Max retries exceeded with url: /apply/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.orfeus-dn.eu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))\n",
+   "secs": 133.6
   },
   {
    "id": "dn-protaiomics",
@@ -384,16 +382,17 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.1
+   "secs": 3.7
   },
   {
    "id": "dn-realise",
    "co": "REALISE (MSCA Doctoral Network)",
    "type": "watch",
-   "ok": false,
-   "error": "RuntimeError: GET https://realise-dn.eu/recruitment/ failed: SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
-   "trace": "b-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2214, in watch_list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://realise-dn.eu/recruitment/ failed: SSLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)\n",
-   "secs": 16.4
+   "ok": true,
+   "raw": 1,
+   "matched": 0,
+   "complete": true,
+   "secs": 1.0
   },
   {
    "id": "dn-reffracteur",
@@ -403,7 +402,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.1
+   "secs": 1.7
   },
   {
    "id": "dn-specx",
@@ -413,7 +412,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.5
+   "secs": 3.3
   },
   {
    "id": "dn-spring",
@@ -423,7 +422,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "id": "dn-surerob",
@@ -433,7 +432,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.0
+   "secs": 2.2
   },
   {
    "id": "dn-trackaf",
@@ -443,7 +442,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 1.2
   },
   {
    "id": "dn-train-fast",
@@ -463,7 +462,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.4
+   "secs": 1.9
   },
   {
    "id": "dn-variabiliti",
@@ -473,7 +472,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.9
+   "secs": 0.6
   },
   {
    "id": "dn-wildbotics",
@@ -483,18 +482,18 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "id": "epfl-phd",
    "co": "EPFL",
    "type": "sf_rss",
    "ok": true,
-   "raw": 39,
-   "matched": 6,
+   "raw": 41,
+   "matched": 5,
    "complete": false,
    "details": 0,
-   "secs": 3.2,
+   "secs": 3.3,
    "new": 0,
    "closed": 0
   },
@@ -507,7 +506,7 @@
    "matched": 28,
    "complete": true,
    "details": 0,
-   "secs": 1.3,
+   "secs": 1.2,
    "new": 0,
    "closed": 0
   },
@@ -521,20 +520,20 @@
    "complete": true,
    "details": 0,
    "secs": 0.1,
-   "new": 2,
-   "closed": 2
+   "new": 0,
+   "closed": 0
   },
   {
    "id": "kuleuven-phd",
    "co": "KU Leuven",
    "type": "kuleuven",
    "ok": true,
-   "raw": 32,
-   "matched": 23,
+   "raw": 34,
+   "matched": 24,
    "complete": true,
    "details": 0,
-   "secs": 3.2,
-   "new": 3,
+   "secs": 3.4,
+   "new": 2,
    "closed": 1
   },
   {
@@ -558,7 +557,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.1
+   "secs": 1.3
   },
   {
    "id": "ugent-phd",
@@ -569,7 +568,7 @@
    "matched": 6,
    "complete": true,
    "details": 0,
-   "secs": 2.0,
+   "secs": 1.9,
    "new": 0,
    "closed": 0
   },
@@ -578,12 +577,12 @@
    "co": "Università di Zurigo (UZH)",
    "type": "prospective",
    "ok": true,
-   "raw": 100,
+   "raw": 97,
    "matched": 11,
    "complete": true,
    "details": 0,
-   "secs": 1.3,
-   "new": 1,
+   "secs": 1.6,
+   "new": 0,
    "closed": 0
   },
   {
