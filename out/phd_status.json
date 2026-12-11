@@ -1,16 +1,17 @@
 {
- "run_at": "2026-12-10T06:14:55Z",
- "duration_s": 220,
+ "run_at": "2026-12-11T08:30:31Z",
+ "duration_s": 272,
  "sources": 55,
  "failed": [
   "abg",
+  "criteo-ai-lab",
   "dn-lowdataml",
-  "dn-orfeus"
+  "dn-variabiliti"
  ],
  "blocked": [],
- "new": 19,
- "open": 804,
- "recent": 127,
+ "new": 23,
+ "open": 816,
+ "recent": 108,
  "candidates": null,
  "warnings": [],
  "coverage": {
@@ -28,43 +29,42 @@
    "ok": false,
    "error": "Gone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche",
    "trace": "ner/work/job-radar/job-radar/scan.py\", line 2306, in run_source\n    recs, complete = lister(src)\n                     ^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 2142, in abg_list\n    html = http(\"POST\", \"https://www.abg.asso.fr/fr/candidatOffres/recherche\", expect=\"text\", headers=hdr,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 618, in http\n    raise Gone(f\"{r.status_code} {url}\")\nGone: 404 https://www.abg.asso.fr/fr/candidatOffres/recherche\n",
-   "secs": 3.3
+   "secs": 3.5
   },
   {
    "id": "at-nl",
    "co": "AcademicTransfer",
    "type": "academictransfer",
    "ok": true,
-   "raw": 52,
-   "matched": 38,
+   "raw": 54,
+   "matched": 39,
    "complete": false,
    "details": 0,
-   "secs": 219.4,
-   "new": 6,
-   "closed": 3
+   "secs": 229.7,
+   "new": 1,
+   "closed": 2
   },
   {
    "id": "boards-phd",
    "co": "Dottorati da LinkedIn, Indeed e altri portali",
    "type": "board_phd",
    "ok": true,
-   "raw": 784,
-   "matched": 499,
+   "raw": 773,
+   "matched": 488,
    "complete": true,
    "details": 0,
-   "secs": 0.2,
-   "new": 11,
+   "secs": 0.1,
+   "new": 19,
    "closed": 0
   },
   {
    "id": "criteo-ai-lab",
    "co": "Criteo AI Lab",
    "type": "watch",
-   "ok": true,
-   "raw": 1,
-   "matched": 0,
-   "complete": true,
-   "secs": 1.0
+   "ok": false,
+   "error": "RuntimeError: GET https://ailab.criteo.com/careers/ failed: ConnectTimeout: HTTPSConnectionPool(host='ailab.criteo.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ailab.criteo.com', port=443) at 0x7b36ab497a70>, 'Connection to ailab.criteo.com timed ",
+   "trace": "st\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://ailab.criteo.com/careers/ failed: ConnectTimeout: HTTPSConnectionPool(host='ailab.criteo.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ailab.criteo.com', port=443) at 0x7b36ab497a70>, 'Connection to ailab.criteo.com timed out. (connect timeout=40)'))\n",
+   "secs": 133.2
   },
   {
    "id": "dn-aegis",
@@ -74,7 +74,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "id": "dn-biohybrite",
@@ -84,7 +84,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 3.0
   },
   {
    "id": "dn-bridge-ai",
@@ -94,7 +94,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 1.2
   },
   {
    "id": "dn-bug-id",
@@ -104,7 +104,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 1.3
   },
   {
    "id": "dn-cafe-bio",
@@ -114,7 +114,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 1.1
   },
   {
    "id": "dn-capture",
@@ -154,7 +154,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 4.9
+   "secs": 4.5
   },
   {
    "id": "dn-diamond",
@@ -164,7 +164,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "id": "dn-elegance",
@@ -174,7 +174,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 2.6
   },
   {
    "id": "dn-elevate",
@@ -184,7 +184,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.5
+   "secs": 2.6
   },
   {
    "id": "dn-emanaire",
@@ -194,7 +194,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "id": "dn-endure",
@@ -204,7 +204,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.6
+   "secs": 2.4
   },
   {
    "id": "dn-evomg-dn",
@@ -214,7 +214,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 5.3
+   "secs": 8.2
   },
   {
    "id": "dn-fados",
@@ -224,7 +224,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 1.2
   },
   {
    "id": "dn-framebio",
@@ -234,7 +234,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 4.0
   },
   {
    "id": "dn-genaide",
@@ -244,7 +244,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.0
+   "secs": 6.1
   },
   {
    "id": "dn-genome",
@@ -254,7 +254,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.4
   },
   {
    "id": "dn-heal-4ward",
@@ -264,7 +264,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 2.1
   },
   {
    "id": "dn-her-care",
@@ -274,7 +274,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 1.6
   },
   {
    "id": "dn-intros",
@@ -284,7 +284,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.5
+   "secs": 1.4
   },
   {
    "id": "dn-istride",
@@ -294,7 +294,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 5.3
+   "secs": 5.1
   },
   {
    "id": "dn-justhealth",
@@ -304,7 +304,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "id": "dn-lowdataml",
@@ -313,7 +313,7 @@
    "ok": false,
    "error": "RuntimeError: GET https://lowdataml-dn.com/open-positions failed: ConnectionError: HTTPSConnectionPool(host='lowdataml-dn.com', port=443): Max retries exceeded with url: /open-positions (Caused by NewConnectionError(\"HTTPSConnection(host='lowdataml-dn.com', port=443): Failed to establish a new connection: [Errno ",
    "trace": "list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://lowdataml-dn.com/open-positions failed: ConnectionError: HTTPSConnectionPool(host='lowdataml-dn.com', port=443): Max retries exceeded with url: /open-positions (Caused by NewConnectionError(\"HTTPSConnection(host='lowdataml-dn.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))\n",
-   "secs": 15.0
+   "secs": 13.9
   },
   {
    "id": "dn-mediculous-remedy",
@@ -323,7 +323,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "id": "dn-met2adapt",
@@ -343,7 +343,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.5
+   "secs": 1.8
   },
   {
    "id": "dn-miningbrines",
@@ -353,7 +353,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.5
+   "secs": 16.5
   },
   {
    "id": "dn-mlcare",
@@ -363,16 +363,17 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 2.8
+   "secs": 2.6
   },
   {
    "id": "dn-orfeus",
    "co": "ORFeus (MSCA Doctoral Network)",
    "type": "watch",
-   "ok": false,
-   "error": "RuntimeError: GET https://www.orfeus-dn.eu/apply/ failed: ConnectionError: HTTPSConnectionPool(host='www.orfeus-dn.eu', port=443): Max retries exceeded with url: /apply/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.orfeus-dn.eu', port=443): Failed to establish a new connection: [Errno 101] Network is ",
-   "trace": "4, in watch_list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://www.orfeus-dn.eu/apply/ failed: ConnectionError: HTTPSConnectionPool(host='www.orfeus-dn.eu', port=443): Max retries exceeded with url: /apply/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.orfeus-dn.eu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))\n",
-   "secs": 133.6
+   "ok": true,
+   "raw": 1,
+   "matched": 0,
+   "complete": true,
+   "secs": 1.6
   },
   {
    "id": "dn-protaiomics",
@@ -382,7 +383,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.7
+   "secs": 5.0
   },
   {
    "id": "dn-realise",
@@ -402,7 +403,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.7
+   "secs": 2.5
   },
   {
    "id": "dn-specx",
@@ -412,7 +413,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 3.3
+   "secs": 1.7
   },
   {
    "id": "dn-spring",
@@ -422,7 +423,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "id": "dn-surerob",
@@ -442,7 +443,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.2
+   "secs": 1.6
   },
   {
    "id": "dn-train-fast",
@@ -452,7 +453,8 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.4
+   "secs": 1.4,
+   "new": 1
   },
   {
    "id": "dn-unchange",
@@ -462,17 +464,16 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.9
+   "secs": 4.7
   },
   {
    "id": "dn-variabiliti",
    "co": "VARIABILITI (MSCA Doctoral Network)",
    "type": "watch",
-   "ok": true,
-   "raw": 1,
-   "matched": 0,
-   "complete": true,
-   "secs": 0.6
+   "ok": false,
+   "error": "RuntimeError: GET https://variabiliti-dn.eu/ failed: ConnectionError: HTTPSConnectionPool(host='variabiliti-dn.eu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='variabiliti-dn.eu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab",
+   "trace": " line 2214, in watch_list\n    text = page_text(src[\"url\"])\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/job-radar/job-radar/scan.py\", line 762, in page_text\n    return strip_html(http(\"GET\", url, expect=\"text\"))\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: GET https://variabiliti-dn.eu/ failed: ConnectionError: HTTPSConnectionPool(host='variabiliti-dn.eu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='variabiliti-dn.eu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))\n",
+   "secs": 253.6
   },
   {
    "id": "dn-wildbotics",
@@ -493,8 +494,8 @@
    "matched": 5,
    "complete": false,
    "details": 0,
-   "secs": 3.3,
-   "new": 0,
+   "secs": 3.9,
+   "new": 1,
    "closed": 0
   },
   {
@@ -502,11 +503,11 @@
    "co": "ETH Zurich",
    "type": "ethz",
    "ok": true,
-   "raw": 143,
+   "raw": 140,
    "matched": 28,
    "complete": true,
    "details": 0,
-   "secs": 1.2,
+   "secs": 1.3,
    "new": 0,
    "closed": 0
   },
@@ -515,25 +516,25 @@
    "co": "Dottorati industriali (fonti aziendali)",
    "type": "industrial",
    "ok": true,
-   "raw": 38,
-   "matched": 38,
+   "raw": 34,
+   "matched": 34,
    "complete": true,
    "details": 0,
-   "secs": 0.1,
+   "secs": 0.0,
    "new": 0,
-   "closed": 0
+   "closed": 4
   },
   {
    "id": "kuleuven-phd",
    "co": "KU Leuven",
    "type": "kuleuven",
    "ok": true,
-   "raw": 34,
+   "raw": 35,
    "matched": 24,
    "complete": true,
    "details": 0,
-   "secs": 3.4,
-   "new": 2,
+   "secs": 3.3,
+   "new": 1,
    "closed": 1
   },
   {
@@ -545,7 +546,7 @@
    "matched": 0,
    "complete": true,
    "details": 0,
-   "secs": 1.1,
+   "secs": 1.2,
    "new": 0,
    "closed": 0
   },
@@ -557,7 +558,7 @@
    "raw": 1,
    "matched": 0,
    "complete": true,
-   "secs": 1.3
+   "secs": 1.4
   },
   {
    "id": "ugent-phd",
@@ -568,7 +569,7 @@
    "matched": 6,
    "complete": true,
    "details": 0,
-   "secs": 1.9,
+   "secs": 1.0,
    "new": 0,
    "closed": 0
   },
@@ -577,11 +578,11 @@
    "co": "Università di Zurigo (UZH)",
    "type": "prospective",
    "ok": true,
-   "raw": 97,
+   "raw": 98,
    "matched": 11,
    "complete": true,
    "details": 0,
-   "secs": 1.6,
+   "secs": 1.4,
    "new": 0,
    "closed": 0
   },
